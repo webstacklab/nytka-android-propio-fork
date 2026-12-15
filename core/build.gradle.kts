@@ -9,7 +9,9 @@ plugins {
 
 android {
     namespace = "io.github.nytka_app.core"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 2 }
+    }
     defaultConfig { minSdk = 31 }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17

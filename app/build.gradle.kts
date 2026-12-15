@@ -19,7 +19,9 @@ val pilotRevision = System.getenv("NYTKA_PILOT_REVISION")?.toInt() ?: 1
 
 android {
     namespace = "io.github.nytka_app"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 2 }
+    }
 
     defaultConfig {
         applicationId = "io.github.nytka_app.piloto"
