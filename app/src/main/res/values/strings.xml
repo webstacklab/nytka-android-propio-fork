@@ -1,6 +1,6 @@
 <resources>
     <!-- App -->
-    <string name="app_name" translatable="false">Nytka</string>
+    <string name="app_name" translatable="false">Nytka Propio</string>
 
     <!-- Common -->
     <string name="action_back">Back</string>
