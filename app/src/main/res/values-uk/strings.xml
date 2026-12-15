@@ -1,0 +1,1000 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+
+    <!-- Common -->
+    <string name="action_back">Назад</string>
+    <string name="action_search">Пошук</string>
+    <string name="action_more">Ще</string>
+    <string name="action_retry">Повторити</string>
+    <string name="ask_empty">Поставте питання про ваші розмови. Відповідь покаже розмови, з яких вона взята.</string>
+    <string name="list_loading">Завантаження</string>
+    <string name="list_error_safe">Ваші записи не постраждали.</string>
+    <string name="list_offline_title">Немає звʼязку з сервером</string>
+    <string name="list_offline_body">Записи залишаються на телефоні й завантажаться, щойно сервер стане доступний. Потягніть вниз, щоб спробувати ще раз.</string>
+    <string name="action_save">Зберегти</string>
+    <string name="action_cancel">Скасувати</string>
+    <string name="action_create">Створити</string>
+    <string name="action_done">Готово</string>
+    <string name="action_delete">Видалити</string>
+    <string name="action_rename">Перейменувати</string>
+    <string name="action_copy">Копіювати</string>
+    <string name="action_allow">Дозволити</string>
+    <string name="open_settings">Відкрити налаштування</string>
+    <string name="action_show_more">Показати більше</string>
+    <string name="hide_done_tasks">Приховати виконані завдання</string>
+    <string name="show_done_tasks">Показати виконані завдання</string>
+    <string name="nothing_done_yet">Поки що нічого не виконано</string>
+    <string name="set">Задати</string>
+    <string name="not_set">Не задано</string>
+    <string name="testing">Перевірка…</string>
+    <string name="continue_action">Продовжити</string>
+    <string name="i_understand">Я розумію</string>
+    <string name="regenerate_summary">Створити підсумок ще раз</string>
+    <string name="raw_transcription">Повний текст</string>
+    <string name="summary">Підсумок</string>
+    <string name="tasks">Завдання</string>
+    <string name="has_bookmarks_content_description">Є закладки</string>
+
+    <!-- Server notices -->
+    <string name="server_needs_update">Цей сервер потребує оновлення</string>
+    <string name="app_needs_admin_token">Застосунку потрібен адміністративний токен</string>
+    <string name="item_no_longer_exists">Цього елемента більше немає</string>
+
+    <!-- Developer -->
+    <string name="developer_mode">Режим розробника</string>
+    <string name="developer_mode_title">Режим розробника</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="packets_per_second_format">Пакети: %.1f на секунду</string>
+    <string name="lost_percent_format">Втрачено: %.2f%% (менше 1%% — це нормально)</string>
+    <string name="frames_dropped">Втрачено кадрів: %d</string>
+    <string name="frames_this_session">Кадрів у цій сесії: %d</string>
+    <string name="queue_and_upload">Черга та вивантаження</string>
+    <string name="queue_mb_format">Черга: %.1f МБ</string>
+    <string name="sealed_chunks_and_unsealed_format">Запечатані частини: %1$d, кадри ще не запечатані: %2$d</string>
+    <string name="chunks_dropped_at_cap">Відкинуто частин на межі черги: %d</string>
+    <string name="uploaded_this_run">Вивантажено за цей запуск: %d</string>
+    <string name="last_upload_none">Останнє вивантаження: відсутнє</string>
+    <string name="server">Сервер</string>
+    <string name="check_status">Перевірити стан</string>
+    <string name="server_settings">Налаштування сервера</string>
+    <string name="access_tokens">Токени доступу</string>
+    <string name="webhooks">Вебхуки</string>
+    <string name="testing_section">Перевірка</string>
+    <string name="fake_pendant_label">Фейковий кулон (відтворює вбудований запис)</string>
+    <string name="high_priority_connection_label">Запитувати з’єднання з високим пріоритетом</string>
+    <string name="save_next_60_seconds">Зберегти наступні 60 секунд кадрів</string>
+    <string name="copy_debug_report">Копіювати звіт про налагодження</string>
+    <string name="diagnostics">Діагностика</string>
+    <string name="diagnostics_samples_format">%d вимірів зберігається 7 днів, по одному кожні 10 секунд, поки триває запис</string>
+    <string name="export_diagnostics">Експортувати діагностику</string>
+
+    <!-- Server settings -->
+    <string name="server_settings_title">Налаштування сервера</string>
+    <string name="saved_server_values">Збережено. Сервер використає нові значення з наступного запуску</string>
+    <string name="set_by_server_env">Задано оточенням сервера</string>
+    <string name="default_with_empty">За замовчуванням: %s. Порожнє значення поверне його</string>
+
+    <!-- Tokens -->
+    <string name="access_tokens_title">Токени доступу</string>
+    <string name="create_token">Створити токен</string>
+    <string name="revoke">Скасувати</string>
+    <string name="name">Назва</string>
+    <string name="token_name_label">Назва</string>
+
+    <!-- Webhooks -->
+    <string name="webhooks_title">Вебхуки</string>
+
+    <!-- Conversations -->
+    <string name="conversations_title">Розмови</string>
+    <string name="no_conversations_yet">Розмов ще немає</string>
+    <string name="summary_failed">Не вдалося створити підсумок</string>
+    <string name="summarizing">Створення підсумку</string>
+    <string name="time_range_and_length_format">%1$s · %2$s</string>
+    <plurals name="bookmarks_count_format">
+        <item quantity="one">%d закладка</item>
+        <item quantity="few">%d закладки</item>
+        <item quantity="many">%d закладок</item>
+        <item quantity="other">%d закладки</item>
+    </plurals>
+    <string name="back_content_description">Назад</string>
+    <string name="more_content_description">Ще</string>
+    <string name="search_content_description">Пошук</string>
+    <string name="has_bookmarks">Є закладки</string>
+
+    <!-- Conversation screen -->
+    <string name="summary_card_title">Підсумок</string>
+    <string name="tasks_card_title">Завдання</string>
+    <string name="task_save_failed">Не вдалося зберегти завдання</string>
+    <string name="summary_not_made_now">Зараз підсумок створити неможливо: розмова ще триває або на сервері не налаштовано мовну модель</string>
+    <string name="me">Я</string>
+
+    <!-- Search -->
+    <string name="search_title">Пошук</string>
+    <string name="search_hint">Шукати в розмовах і спогадах</string>
+    <string name="nothing_found">Нічого не знайдено</string>
+
+    <!-- First run -->
+    <string name="server_step_description">Адреса та токен вашого сервера Nytka з його файлу .env</string>
+    <string name="server_url_hint">Адреса сервера, наприклад https://nytka.example.com</string>
+    <string name="token_hint">Токен</string>
+    <string name="private_network_label">Приватна мережа (дозволити звичайний HTTP)</string>
+    <string name="private_network_warning">Звичайний HTTP надсилає аудіо без шифрування. Використовуйте його лише у VPN або власній мережі, якій довіряєте</string>
+    <string name="permissions_description">Nytka потрібен дозвіл на пристрої поблизу, щоб зв\'язатися з кулоном, і дозвіл на сповіщення, щоб показувати, що триває запис. Він ніколи не використовує мікрофон телефона</string>
+    <string name="permissions_denied_nearby">Без дозволу на пристрої поблизу Nytka не може зв\'язатися з кулоном. Натисніть «Дозволити», щоб запит повторили</string>
+    <string name="permissions_blocked_nearby">Без дозволу на пристрої поблизу Nytka не може зв\'язатися з кулоном. Якщо Android більше не запитує, увімкніть його в системних налаштуваннях Nytka, потім поверніться й натисніть «Дозволити»</string>
+    <string name="scan_qr_code">Сканувати QR-код</string>
+    <string name="scan_qr_code_description">Nytka використовує камеру лише для читання QR-коду вашого сервера, щоб заповнити його адресу й токен. Вона ніколи не робить фото і не записує відео</string>
+    <string name="scan_qr_code_prompt">Наведіть камеру на QR-код вашого сервера</string>
+    <string name="scan_qr_code_denied">Без камери Nytka не може зчитати код. Натисніть «Сканувати QR-код», щоб запит повторили, або введіть адресу й токен вище</string>
+
+    <!-- Tasks -->
+
+    <!-- Device -->
+    <string name="device_title">Пристрій</string>
+    <string name="pendant">Кулон</string>
+    <string name="no_pendant_paired">Кулон не спарено</string>
+    <string name="connected">Підключено</string>
+    <string name="connecting">Підключення…</string>
+    <string name="disconnected">Не підключено</string>
+    <string name="battery_percent_format">Батарея %d%%</string>
+    <string name="firmware_format">Прошивка %s</string>
+    <string name="pair_pendant">Спарити кулон</string>
+    <string name="forget">Забути</string>
+    <string name="mute">Без звуку</string>
+    <string name="people">Люди</string>
+    <string name="people_description">Люди мають власну вкладку</string>
+    <string name="about">Про застосунок</string>
+    <plurals name="taps_to_developer_format">
+        <item quantity="one">Ще %d натискання до режиму розробника</item>
+        <item quantity="few">Ще %d натискання до режиму розробника</item>
+        <item quantity="many">Ще %d натискань до режиму розробника</item>
+        <item quantity="other">Ще %d натискання до режиму розробника</item>
+    </plurals>
+    <string name="about_affiliation">Незалежний проєкт для кулона Omi; не пов\'язаний із Based Hardware</string>
+    <string name="pairing_chooser_no_pendant">Список вибору не повернув жодного кулона</string>
+    <string name="delete_conversation_title">Видалити цю розмову?</string>
+    <string name="delete_conversation_message">Її текст і аудіо буде видалено з вашого сервера. Це не можна скасувати</string>
+    <string name="local_network_blocked_message">Якщо цей сервер у вашій локальній мережі, Android заблокує його, доки ви не ввімкнете «Пристрої поблизу» для Nytka</string>
+    <string name="people_title">Люди</string>
+    <string name="people_section">Люди</string>
+    <string name="unnamed_voices_section">Голоси без імен</string>
+    <string name="no_people_yet">Імен ще немає. Торкніться голосу нижче або спікера в розмові</string>
+    <string name="no_unnamed_voices">Немає голосів без імен</string>
+
+    <!-- Firmware notice -->
+    <string name="firmware_check_label">Перевіряти нову прошивку кулона</string>
+    <string name="firmware_check_explanation">Не частіше ніж раз на день, поки цей екран показує підключений кулон Omi, Nytka запитує в GitHub найновіший реліз прошивки Omi. GitHub бачить вашу IP-адресу, як і будь-який вебсайт; нічого про вас, кулон чи ваш сервер не надсилається. Nytka лише повідомляє: вона ніколи не встановлює прошивку.</string>
+    <string name="firmware_available_format">Доступна прошивка %1$s (на цьому кулоні %2$s).</string>
+    <string name="firmware_how_to_update">Як оновити</string>
+
+    <!-- Segment marks -->
+    <string name="segment_mark_me">Це я</string>
+    <string name="segment_mark_not_me">Це не я</string>
+    <string name="segment_mark_clear">Очистити</string>
+    <string name="segment_source_marked">позначено</string>
+    <string name="segment_source_voice">голос</string>
+    <string name="segment_source_provider">сервіс транскрипції</string>
+
+    <!-- Your voice -->
+    <string name="voice_title">Ваш голос</string>
+    <string name="voice_entry_summary">Навчіть Nytka вашого голосу, щоб вона позначала ваші репліки як ваші.</string>
+    <string name="voice_entry_button">Ваш голос</string>
+    <string name="voice_loading">Читаю дані сервера…</string>
+    <string name="voice_not_enrolled">Голос ще не записано. Доки ви цього не зробите, Nytka використовує позначки сервісу транскрипції.</string>
+    <string name="voice_enrolled_at">Записано %s</string>
+    <string name="voice_updated_at">Відбиток голосу востаннє змінено %s</string>
+    <string name="voice_samples">Зразків: %d</string>
+    <plurals name="voice_learned">
+        <item quantity="one">Відтоді вивчено ще %d ваш фрагмент</item>
+        <item quantity="few">Відтоді вивчено ще %d ваші фрагменти</item>
+        <item quantity="many">Відтоді вивчено ще %d ваших фрагментів</item>
+        <item quantity="other">Відтоді вивчено ще %d вашого фрагмента</item>
+    </plurals>
+    <string name="voice_no_model">На сервері немає моделі мовця, тож він не може вивчити голос.</string>
+    <string name="voice_languages">Якими мовами ви говорите?</string>
+    <string name="voice_language_uk">Українська</string>
+    <string name="voice_language_ru">Російська</string>
+    <string name="voice_language_en">Англійська</string>
+    <string name="voice_how">Носіть кулон як завжди й читайте речення вголос у тихому місці, у звичному темпі. Читайте загалом щонайменше 30 секунд: якщо мова одна, прочитайте її речення двічі. Поки ви читаєте, звук кулона йде на запис голосу, а не в розмову.</string>
+    <string name="voice_enroll">Записати голос</string>
+    <string name="voice_reenroll">Записати знову</string>
+    <string name="voice_add_more">Додати ще</string>
+    <string name="voice_add_more_hint">«Записати знову» починає з нуля. «Додати ще» додає новий запис до відбитка голосу, наприклад для іншої мови.</string>
+    <string name="voice_reset">Забути вивчене</string>
+    <string name="voice_forget">Забути мій голос</string>
+    <string name="voice_read_aloud">Прочитайте вголос</string>
+    <string name="voice_elapsed">%1$d с із %2$d с</string>
+    <string name="voice_pendant_silent">Кулон не надсилає звук. Підключіть його й увімкніть мікрофон.</string>
+    <string name="voice_full">Досягнуто межі у 120 секунд. Надішліть запис.</string>
+    <string name="voice_send">Надіслати</string>
+    <string name="voice_sending">Надсилаю…</string>
+    <string name="voice_forget_title">Забути ваш голос?</string>
+    <string name="voice_forget_text">Nytka видалить відбиток вашого голосу, відбитки всіх фрагментів і зроблені з них позначки. Репліки знову матимуть позначки сервісу транскрипції. Ваші власні позначки «це я» залишаться.</string>
+    <string name="voice_forget_confirm">Забути</string>
+
+    <!-- Your voice: results -->
+    <plurals name="voice_speech_seconds">
+        <item quantity="one">%d секунда</item>
+        <item quantity="few">%d секунди</item>
+        <item quantity="many">%d секунд</item>
+        <item quantity="other">%d секунди</item>
+    </plurals>
+    <plurals name="voice_sample_count">
+        <item quantity="one">%d зразок</item>
+        <item quantity="few">%d зразки</item>
+        <item quantity="many">%d зразків</item>
+        <item quantity="other">%d зразка</item>
+    </plurals>
+    <string name="voice_done">Голос записано: %1$s мовлення, %2$s.</string>
+    <string name="voice_too_little_speech">Nytka почула лише %1$s мовлення, а потрібно щонайменше 20 секунд. Прочитайте речення ще раз, трохи довше, тримаючи кулон близько.</string>
+    <string name="voice_too_few_samples">Мовлення замало, щоб скласти 3 зразки. Читайте довше, без довгих пауз.</string>
+    <string name="voice_samples_disagree">Зразки не схожі на один голос. Запишіть ще раз у тихому місці, коли ніхто інший не говорить.</string>
+    <string name="voice_refused">Сервер не зміг використати цей запис. Запишіть ще раз.</string>
+    <string name="voice_too_long">Запис довший за 120 секунд. Запишіть ще раз і надішліть раніше.</string>
+    <string name="voice_unreadable">Сервер не зміг прочитати звук. Запишіть ще раз.</string>
+    <string name="voice_other_model">Відбиток голосу зроблено іншою моделлю мовця. Натисніть «Записати знову», щоб почати з нуля.</string>
+    <string name="voice_not_recording">Кулон не надсилає звук. Підключіть його й увімкніть мікрофон, тоді почніть знову.</string>
+    <string name="voice_nothing_recorded">Нічого не записано. Перевірте, що кулон підключено й мікрофон увімкнено.</string>
+    <string name="voice_forgotten">Ваш голос забуто.</string>
+    <string name="voice_reset_done">Повернено голос, який ви записали.</string>
+
+    <!-- People: tab and list -->
+    <string name="tab_conversations">Розмови</string>
+    <string name="tab_tasks">Завдання</string>
+    <string name="tab_memories">Памʼять</string>
+    <string name="tab_people">Люди</string>
+    <string name="tab_ask">Запитати</string>
+    <string name="action_close">Закрити</string>
+    <string name="last_seen_today_format">Сьогодні %1$s</string>
+    <string name="last_seen_yesterday">Учора</string>
+    <string name="people_last_heard_format">Чули: %1$s</string>
+    <string name="people_never_heard">Ще не чули</string>
+    <string name="people_last_heard_unknown">невідомо</string>
+    <string name="unnamed_voice_line_format">%1$s · востаннє чули: %2$s</string>
+    <plurals name="people_fact_count">
+        <item quantity="one">%d факт</item>
+        <item quantity="few">%d факти</item>
+        <item quantity="many">%d фактів</item>
+        <item quantity="other">%d факту</item>
+    </plurals>
+    <plurals name="people_line_count">
+        <item quantity="one">%d репліка</item>
+        <item quantity="few">%d репліки</item>
+        <item quantity="many">%d реплік</item>
+        <item quantity="other">%d репліки</item>
+    </plurals>
+    <string name="people_unknown_voice">Невідомий голос</string>
+    <string name="people_name_label">Ім\'я</string>
+    <string name="people_merge_action">Об\'єднати з іншою людиною</string>
+    <string name="people_merge_title_format">Об\'єднати %1$s з</string>
+    <string name="people_merge_nobody">Немає з ким об\'єднувати.</string>
+    <string name="people_delete_title_format">Видалити %1$s?</string>
+    <string name="people_delete_text">Їхні репліки залишаться, але знову покажуть невідомий голос. Якщо видалити ще й модель голосу, збережений відбиток зникне зі служби транскрипції, і голос більше не розпізнаватиметься. Це не можна скасувати.</string>
+    <string name="people_delete_and_forget">Видалити разом із моделлю голосу</string>
+    <string name="people_delete_keep_model">Видалити, модель голосу залишити</string>
+    <string name="people_renamed_format">Нове ім\'я: %1$s.</string>
+    <string name="people_voice_named_format">Голосу дано ім\'я %1$s.</string>
+    <string name="people_merged_format">%1$s об\'єднано з %2$s.</string>
+    <string name="people_deleted_format">%1$s видалено.</string>
+    <string name="people_deleted_voice_model_format">%1$s видалено разом із моделлю голосу.</string>
+    <string name="people_deleted_voice_model_stays_format">%1$s видалено, але модель голосу не вдалося прибрати.</string>
+    <string name="people_name_taken_format">Когось уже звуть %1$s.</string>
+    <!-- People: consent chime -->
+    <string name="consent_chime_title">Сигнал про запис</string>
+    <string name="consent_chime_label">Сигнал під час запису</string>
+    <string name="consent_chime_interval_format">Кожні %d хв</string>
+    <string name="consent_chime_explanation">Короткий звук із телефона повідомляє людям поруч, що кулон записує. Мікрофон не використовується. Гучність така, як у сповіщень, тож у беззвучному режимі або коли «Не турбувати» блокує сповіщення, ви його не почуєте.</string>
+
+    <!-- People: meeting briefs (A-P8) -->
+    <string name="briefs_title">Підсумки зустрічей</string>
+    <string name="briefs_label">Сповіщати про підсумки зустрічей</string>
+    <string name="briefs_explanation">Коли в календарі є зустріч із кимось, кого ви назвали, сервер пише короткий підсумок. Nytka перевіряє кожні 15 хвилин і показує сповіщення. На екрані блокування немає імен і фактів.</string>
+    <string name="briefs_no_feed">На вашому сервері немає календаря</string>
+    <string name="briefs_permission_denied">Без сповіщень Nytka не може показати підсумок. Увімкніть ще раз, щоб Android запитав знову</string>
+    <string name="briefs_permission_blocked">Без сповіщень Nytka не може показати підсумок. Якщо Android більше не питає, дозвольте сповіщення в системних налаштуваннях Nytka й увімкніть ще раз</string>
+    <string name="location_tags_title">Теги місць</string>
+    <string name="location_tags_label">Позначати розмови приблизним місцем</string>
+    <string name="location_tags_explanation">Nytka зчитує приблизну геолокацію на початку сесії запису й, щойно сервер створить розмову, додає назву збереженого місця або мітку рівня міста як тег. Точні координати не залишають телефон.</string>
+    <string name="location_tags_permission_denied">Без геолокації Nytka не може позначати розмови. Увімкніть ще раз, щоб побачити запит</string>
+    <string name="location_tags_permission_blocked">Без геолокації Nytka не може позначати розмови. Якщо Android більше не питає, дозвольте геолокацію в системних налаштуваннях Nytka й увімкніть ще раз</string>
+    <string name="location_tags_place_name">Назва місця</string>
+    <string name="location_tags_add_place">Зберегти поточне місце</string>
+    <string name="location_tags_remove_place">Видалити</string>
+    <string name="quiet_day_channel">Рівень звуку</string>
+    <string name="quiet_day_title">Мовлення сьогодні було значно тихішим, ніж зазвичай</string>
+    <string name="quiet_day_text_db">Приблизно на %1$d дБ тихіше, ніж зазвичай. Перевірте, як ви носите кулон: на столі, у кишені чи низько він чує вас гірше.</string>
+    <string name="quiet_day_text_share">%1$d%% сьогоднішнього мовлення було дуже тихим. Перевірте, як ви носите кулон: на столі, у кишені чи низько він чує вас гірше.</string>
+    <string name="brief_channel_name">Підсумки зустрічей</string>
+    <string name="brief_title">Підсумок: %1$s</string>
+    <string name="brief_starts_at">Початок о %1$s</string>
+    <string name="brief_public_title">Підсумок зустрічі готовий</string>
+
+    <!-- Nudges -->
+    <string name="nudges_title">Нагадування</string>
+    <string name="nudges_label">Сповіщати про нагадування</string>
+    <string name="nudges_explanation">Сервер повідомляє Nytka, коли зобов\'язання настає протягом доби, коли готовий вечірній підсумок, коли відкривається інсайт і коли день відрізняється від звичного. Nytka перевіряє кожні 15 хвилин. На екрані блокування немає тексту.</string>
+    <string name="nudges_permission_denied">Без сповіщень Nytka не може показати нагадування. Увімкніть ще раз, щоб Android запитав знову</string>
+    <string name="nudges_permission_blocked">Без сповіщень Nytka не може показати нагадування. Якщо Android більше не питає, дозвольте сповіщення в системних налаштуваннях Nytka й увімкніть ще раз</string>
+    <string name="nudge_channel_name">Нагадування</string>
+    <string name="nudge_public_title">Нагадування від Nytka</string>
+
+    <!-- People: person page -->
+    <string name="person_note_title">Нотатка</string>
+    <string name="person_note_label">Ваша нотатка</string>
+    <string name="person_note_hint">Пишете лише ви. Модель на вашому сервері її не читає і не змінює.</string>
+    <string name="person_note_counter_format">%1$d з %2$d</string>
+    <string name="person_note_saved">Нотатку збережено.</string>
+    <string name="person_facts_title">Факти</string>
+    <string name="person_no_facts">Фактів ще немає</string>
+    <string name="person_fact_add">Додати факт</string>
+    <string name="person_fact_edit">Змінити факт</string>
+    <string name="person_fact_label">Факт</string>
+    <string name="person_fact_exists">Цей факт про них уже є</string>
+    <string name="person_basis_said">Сказали самі</string>
+    <string name="person_basis_about">Сказано про них</string>
+    <string name="person_basis_mentioned">Згадано</string>
+    <string name="person_basis_user">Додано вами</string>
+    <string name="person_tasks_title">Відкриті завдання</string>
+    <string name="person_ledger_title">Обіцянки</string>
+    <string name="person_ledger_by_me">Ви винні їм</string>
+    <string name="person_ledger_to_me">Вони винні вам</string>
+    <string name="person_ledger_none">Нічого відкритого</string>
+    <string name="person_ledger_done_format">Виконано (%1$d)</string>
+    <string name="person_ledger_hide_done">Сховати виконані</string>
+    <string name="person_no_tasks">Їм нічого не винні</string>
+    <string name="person_conversations_title">Розмови</string>
+    <string name="person_no_conversations">Розмов ще немає</string>
+    <string name="person_conversation_untitled">Розмова без назви</string>
+    <string name="people_needs_answer">Чекає на вас</string>
+    <string name="person_forget_action">Забути цю людину</string>
+    <string name="person_forget_title_format">Забути %1$s?</string>
+    <string name="person_forget_text">Буде видалено людину та все, що Nytka побудувала з її реплік: хто говорив (репліки знову покажуть невідомий голос), факти про неї, памʼять, завдання й нотатки, що посилаються лише на неї, відбитки голосу тут і в службі транскрипції, теги та її сторінку теми. Розмови та репліки інших людей залишаться. Це не можна скасувати.</string>
+    <string name="person_forgotten_format">%1$s забуто. Реплік без автора: %2$d · фактів: %3$d · памʼяті, завдань і нотаток: %4$d · відбитків голосу: %5$d</string>
+    <string name="person_forget_confirm">Забути</string>
+    <string name="person_voice_print_none">Відбитка голосу ще немає. Він зберігатиметься на вашому сервері</string>
+    <plurals name="person_voice_print">
+        <item quantity="one">Відбиток голосу на вашому сервері, із %d репліки</item>
+        <item quantity="few">Відбиток голосу на вашому сервері, із %d реплік</item>
+        <item quantity="many">Відбиток голосу на вашому сервері, із %d реплік</item>
+        <item quantity="other">Відбиток голосу на вашому сервері, із %d репліки</item>
+    </plurals>
+    <string name="memory_forgotten">Забуто. Видалено з вашого сервера</string>
+    <string name="memory_forget_named_format">Забути цей спогад: %1$s</string>
+    <string name="memory_edit_named_format">Змінити цей спогад: %1$s</string>
+    <string name="memories_group_today">Сьогодні</string>
+    <string name="memories_group_week">Цього тижня</string>
+    <string name="memories_group_month">Цього місяця</string>
+    <string name="memories_group_earlier">Раніше</string>
+    <string name="person_merge_action">Об\'єднати з…</string>
+
+    <!-- People: name suggestions in conversations (A-P6) -->
+    <string name="suggestion_banner_format">%1$s, імовірно, %2$s</string>
+    <string name="suggestion_unknown_voice">Голос</string>
+    <string name="suggestion_accept">Прийняти</string>
+    <string name="suggestion_reject_format">Не %1$s</string>
+    <string name="accept_all_format">Прийняти всі %1$d</string>
+    <plurals name="accept_all_description">
+        <item quantity="one">Прийняти %1$d пропозицію для %2$s</item>
+        <item quantity="few">Прийняти всі %1$d пропозиції для %2$s</item>
+        <item quantity="many">Прийняти всі %1$d пропозицій для %2$s</item>
+        <item quantity="other">Прийняти всі %1$d пропозиції для %2$s</item>
+    </plurals>
+    <plurals name="accept_all_added">
+        <item quantity="one">%2$s: додано %1$d голос.</item>
+        <item quantity="few">%2$s: додано %1$d голоси.</item>
+        <item quantity="many">%2$s: додано %1$d голосів.</item>
+        <item quantity="other">%2$s: додано %1$d голосу.</item>
+    </plurals>
+    <plurals name="accept_all_skipped">
+        <item quantity="one">Пропущено: %1$d.</item>
+        <item quantity="few">Пропущено: %1$d.</item>
+        <item quantity="many">Пропущено: %1$d.</item>
+        <item quantity="other">Пропущено: %1$d.</item>
+    </plurals>
+    <string name="accept_all_disagree">Ці пропозиції суперечать одна одній. Прийміть їх по одній.</string>
+    <string name="suggestion_failed">Не вдалося зберегти відповідь.</string>
+    <string name="open_person">Відкрити цю людину</string>
+    <!-- People: review inbox (A-P5) -->
+    <string name="review_title">Перевірка</string>
+    <string name="review_inbox_content_description">Вхідні на перевірку</string>
+    <string name="review_empty">Ніщо не чекає на вашу відповідь.</string>
+    <string name="review_someone">хтось</string>
+    <string name="review_clip_expired">Запис уже видалено: минув термін зберігання.</string>
+    <string name="review_unknown_speaker">Хтось</string>
+    <string name="auto_named_title">Названо за вас</string>
+    <string name="auto_named_body">Nytka назвала ці голоси сама. Скасуйте хибні.</string>
+    <string name="auto_named_card_format">Названо: %1$s</string>
+    <string name="auto_named_marker">названо за вас</string>
+    <string name="auto_named_undo_format">Скасувати ім’я %1$s</string>
+    <string name="auto_named_undone_format">Ім’я %1$s скасовано.</string>
+    <string name="auto_named_already_undone">Це ім’я вже скасовано.</string>
+    <string name="review_context_line_format">%1$s: %2$s</string>
+    <string name="review_name_question_format">Це %1$s?</string>
+    <string name="review_label_yours">Це ви сказали?</string>
+    <string name="review_label_other">Це хтось інший?</string>
+    <string name="review_similarity_format">збіг %1$d%%</string>
+    <string name="review_yes">Так</string>
+    <string name="review_no">Ні</string>
+    <string name="review_not_them">Не він</string>
+    <string name="review_already_answered">На це вже відповіли.</string>
+    <!-- People: cards (A-P4) -->
+    <string name="cards_group_title">Хто це?</string>
+    <string name="cards_match_title_format">Це %1$s?</string>
+    <string name="cards_play_clip">Відтворити фрагмент</string>
+    <string name="cards_stop_clip">Зупинити фрагмент</string>
+    <string name="cards_yes">Так</string>
+    <string name="cards_not_them">Це не вони</string>
+    <string name="cards_not_person">Не людина</string>
+    <string name="cards_skip">Пропустити</string>
+    <string name="cards_clip_gone">Запис цієї картки вже видалено.</string>
+    <string name="cards_clip_failed">Не вдалося відтворити фрагмент.</string>
+    <!-- People: settings (A-P7) -->
+    <string name="people_settings_title">Налаштування людей</string>
+    <string name="people_voice_matching_duty">Записувати людей без їхньої згоди в деяких місцях незаконно. Групування голосів зберігає модель голосу кожного, кого ви назвали; вмикайте його лише там, де це дозволено.</string>
+    <string name="people_auto_apply_note">Nytka сама називає голос, коли чує ім’я з упевненістю не менше people.autoApplyConfidence (від 0,5 до 1). Кожне таке ім’я є в «Названо за вас» у вхідних на перевірку, з кнопкою «Скасувати».</string>
+    <string name="voice_models_title">Моделі голосів у Nytka</string>
+    <string name="voice_models_explanation">Nytka зберігає на вашому сервері групи голосів і відбиток голосу кожної названої людини. Ця дія видаляє їх усі. Моделі голосів, які тримає служба транскрипції, вона не чіпає; щоб прибрати таку модель, видаліть людину й оберіть видалення моделі голосу.</string>
+    <string name="voice_models_delete">Видалити всі групи голосів і відбитки</string>
+    <string name="voice_models_confirm_title">Видалити всі групи голосів і відбитки?</string>
+    <string name="voice_models_confirm_text">Ваш сервер видалить кожну групу голосів, кожен відбиток названої людини й кожен збіг голосу, що чекає в черзі перевірки. Люди, імена й репліки залишаться, але Nytka не розпізнаватиме нікого за голосом, доки ви знову не ввімкнете зіставлення голосів і не назвете голоси. Це не можна скасувати.</string>
+    <string name="voice_models_confirm">Видалити все</string>
+    <string name="voice_models_deleted">Усі групи голосів і відбитки видалено.</string>
+    <!-- Tags: chips -->
+    <string name="tags_add">Додати тег</string>
+    <string name="tag_remove_format">Видалити тег %1$s</string>
+    <string name="tags_more_format">+%1$d</string>
+    <string name="tag_sheet_title">Додати тег</string>
+    <string name="tag_field_label">Тег</string>
+    <string name="tags_in_use">Теги, що вже вживаються</string>
+    <string name="tag_invalid">Використовуйте літери, цифри, - або _ (до 32 символів)</string>
+    <string name="tag_too_many">Тут уже 20 тегів.</string>
+    <!-- Tags: filter -->
+    <string name="tag_filter_action">Тег</string>
+    <string name="tag_filter_title">Фільтр за тегом</string>
+    <string name="tag_filter_none">Немає тегів для фільтра.</string>
+    <string name="tag_filter_chip_format">Тег: %1$s</string>
+    <string name="tag_filter_clear_format">Прибрати фільтр за тегом %1$s</string>
+    <string name="tag_filter_empty_format">Немає нічого з тегом %1$s</string>
+    <!-- Tags: proposals -->
+    <string name="tags_suggested">Запропоновані теги</string>
+    <string name="tag_proposal_accept_format">Додати %1$s</string>
+    <string name="tag_proposal_reject_format">Не цей: %1$s</string>
+    <string name="review_tag_conversation_format">Позначити цю розмову тегом %1$s?</string>
+    <string name="review_tag_person_format">Позначити %1$s тегом %2$s?</string>
+    <string name="review_this_person">цю людину</string>
+    <!-- Tags: roles -->
+    <string name="role_suggestion_role_format">Можливо, %1$s — це %2$s</string>
+    <string name="role_suggestion_name_role_format">Можливо, %1$s — це %2$s, %3$s</string>
+    <string name="role_accept_format">Додати як «%1$s»</string>
+    <string name="role_reject">Не це</string>
+    <string name="review_role_question_format">Це %1$s?</string>
+    <string name="review_name_role_question_format">Це %1$s, %2$s?</string>
+    <string name="name_not_known">Ім\'я ще невідоме</string>
+    <string name="action_add_name">Додати ім\'я</string>
+    <string name="role_merged_format">Об\'єднано з %1$s: це ім\'я вже було в списку.</string>
+
+    <!-- More common -->
+    <string name="action_add">Додати</string>
+    <string name="action_edit">Редагувати</string>
+    <string name="action_remove">Прибрати</string>
+    <string name="action_stop">Зупинити</string>
+    <string name="action_discard">Відкинути</string>
+    <string name="action_discard_ellipsis">Відкинути…</string>
+    <string name="action_import">Імпортувати</string>
+    <string name="action_ok">Гаразд</string>
+    <string name="action_ask">Запитати</string>
+    <string name="action_bookmark">Додати закладку</string>
+    <string name="unknown">Невідомо</string>
+    <string name="never">ніколи</string>
+    <string name="unmute">Зі звуком</string>
+    <string name="settings">Налаштування</string>
+    <string name="arrives_in_later_version">З\'явиться в одній із наступних версій</string>
+
+    <!-- Status and tabs -->
+    <string name="muted">Пауза</string>
+    <string name="recording">Записує</string>
+    <string name="capture_off">Запис вимкнено</string>
+    <string name="capture_waiting">Чекає на кулон</string>
+    <string name="capture_sentence_recording">Записує з кулона</string>
+    <string name="capture_sentence_muted">Пауза. Нічого не записується</string>
+    <string name="capture_sentence_waiting">Чекає на кулон. Нічого не записується</string>
+    <string name="capture_sentence_off">Запис вимкнено</string>
+    <string name="capture_open_device">Відкрити пристрій і налаштування</string>
+    <plurals name="needs_you_format">
+        <item quantity="one">%d чекає на вас</item>
+        <item quantity="few">%d чекають на вас</item>
+        <item quantity="many">%d чекають на вас</item>
+        <item quantity="other">%d чекає на вас</item>
+    </plurals>
+    <string name="action_open">Відкрити</string>
+    <string name="appearance">Вигляд</string>
+    <string name="wallpaper_colors_label">Кольори шпалер</string>
+    <string name="wallpaper_colors_explanation">Кнопки й фон підлаштовуються під шпалери. Запис, питання до вас і помилки зберігають свої кольори.</string>
+    <string name="font_licenses">Ліцензії шрифтів</string>
+    <string name="pendant_battery_format">Батарея кулона: %s</string>
+    <string name="server_line_format">Сервер: %s</string>
+    <string name="queued_chunks_format">Частин у черзі: %d</string>
+    <string name="recording_channel">Запис</string>
+    <string name="alerts_channel">Сповіщення</string>
+    <string name="capture_widget_description">Запис чи вимкнений звук, батарея кулона та черга вивантаження — на головному екрані</string>
+
+    <!-- Webhooks screen -->
+    <string name="webhook_title">Вебхук</string>
+    <string name="add_webhook">Додати вебхук</string>
+    <string name="webhook_summary_format">%1$s · %2$s</string>
+    <string name="no_webhooks_yet">Вебхуків ще немає. Вебхук повідомляє інший інструмент, коли з\'являється нова розмова, завдання чи спогад</string>
+    <string name="all_events">Усі події</string>
+    <string name="webhook_last_delivery_format">остання: %s</string>
+    <string name="webhook_no_deliveries">доставок немає</string>
+    <string name="send_test">Надіслати тест</string>
+    <string name="deliveries">Доставки</string>
+    <string name="webhook_delivery_format">%1$s · %2$s</string>
+    <string name="no_deliveries_yet">Доставок ще немає</string>
+    <string name="delete_webhook_title">Видалити цей вебхук?</string>
+    <string name="webhook_url_label">URL</string>
+    <string name="webhook_description_label">Опис (необов\'язково)</string>
+    <string name="signing_secret_title">Секрет підпису</string>
+    <string name="signing_secret_message_format">Скопіюйте його зараз. Його більше не буде показано, і він підписує все, що отримує %s</string>
+
+    <!-- Tokens screen -->
+    <string name="revoke_token_title_format">Скасувати «%s»?</string>
+    <string name="revoke_token_message">Усе, що використовує цей токен, одразу перестане працювати. Це не можна скасувати</string>
+    <string name="token_scope_format">Область: %s</string>
+    <string name="token_created_format">Створено %s</string>
+    <string name="token_last_used_format">Востаннє використано %s</string>
+    <string name="token_revoked_format">Скасовано %s</string>
+    <string name="token_scope_read">Читання: розмови та завдання, а також MCP для агентів</string>
+    <string name="token_scope_admin">Адміністратор: усе, зокрема цей застосунок</string>
+    <string name="token_title_format">Токен «%s»</string>
+    <string name="token_copy_now_message">Скопіюйте його зараз. Сервер не зможе показати його вдруге</string>
+
+    <!-- Developer extras -->
+    <string name="send_diagnostics_to_server">Надсилати діагностику на мій сервер</string>
+    <string name="turn_off_developer_mode">Вимкнути режим розробника</string>
+    <string name="alert_thresholds">Пороги сповіщень</string>
+    <string name="pendant_disconnected_minutes">Кулон відключено, хвилин</string>
+    <string name="server_unreachable_minutes">Сервер недоступний, хвилин</string>
+    <string name="battery_percent_label">Батарея, відсотків</string>
+    <string name="save_thresholds">Зберегти пороги</string>
+
+    <!-- First run extras -->
+    <string name="pairing_step_description">Увімкніть кулон, тримайте його поруч із телефоном і виберіть його у списку, що відкриється</string>
+    <string name="set_up_later">Налаштувати пізніше</string>
+
+    <!-- Tasks extras -->
+    <string name="delete_task_title">Видалити це завдання?</string>
+    <string name="edit_task_title">Редагувати завдання</string>
+    <string name="task_label">Завдання</string>
+    <string name="add_task">Додати завдання</string>
+    <string name="add_task_title">Нове завдання</string>
+    <string name="task_due_add">Додати термін</string>
+    <string name="task_due_edit">Термін</string>
+    <string name="task_due_clear">Без терміну</string>
+    <string name="task_due_format">Термін: %1$s</string>
+
+    <!-- Memories tab -->
+    <string name="no_memories_yet">Спогадів ще немає</string>
+    <string name="add_memory">Додати спогад</string>
+    <string name="edit_memory_title">Редагувати спогад</string>
+    <string name="memory_label">Факт про вас</string>
+
+    <!-- Pendant storage -->
+    <string name="pendant_storage">Пам\'ять кулона</string>
+    <string name="sync_now">Синхронізувати зараз</string>
+    <string name="import_or_discard">Імпортувати чи відкинути…</string>
+    <string name="discard_audio_title">Відкинути збережене аудіо?</string>
+    <string name="discard_audio_message_format">Приблизно %s аудіо буде звільнено на кулоні без читання. Відновити його неможливо</string>
+    <string name="import_audio_title">Імпортувати збережене аудіо?</string>
+    <string name="import_audio_message_format">На кулоні є приблизно %s аудіо, записаного, коли телефона не було поруч. Імпорт читає все й вивантажує на ваш сервер, це займає певний час</string>
+
+    <!-- Device extras -->
+    <string name="no_server_set">Сервер не задано</string>
+    <string name="api_version_format">Версія API %d</string>
+    <string name="api_mismatch_format">Цей сервер працює з API версії %1$d, а цей застосунок — з %2$d. Оновіть той, що старіший</string>
+    <string name="check_again">Перевірити ще раз</string>
+    <string name="server_url_label">Адреса сервера</string>
+    <string name="token_keep_hint">Токен (залиште порожнім, щоб зберегти)</string>
+    <string name="allow_plain_http_title">Дозволити звичайний HTTP?</string>
+    <string name="allow_plain_http_message">Без HTTPS ваше аудіо та тексти передаються мережею без шифрування. Вмикайте це лише для сервера, до якого ви звертаєтеся через VPN або власну мережу, якій довіряєте</string>
+    <string name="app_version_format">Nytka %s</string>
+
+    <!-- Mute schedule -->
+    <string name="mute_schedule">Розклад без звуку</string>
+    <string name="mute_schedule_description">У ці проміжки нічого не записується, ніби ви вимкнули звук. Проміжок може тривати за північ</string>
+    <string name="add_window">Додати проміжок</string>
+    <string name="mute_applied_on_server">Також застосовано на вашому сервері</string>
+    <string name="mute_server_failed_format">Сервер не оновлено: %s Повторимо під час наступного збереження або запуску застосунку</string>
+    <string name="time_zone_hint_format">Часовий пояс вашого сервера — UTC або не задано, а цей телефон перебуває в %1$s. Задайте серверу %1$s, інакше проміжки діятимуть там у неправильні години</string>
+    <string name="set_server_time_zone_format">Задати серверу часовий пояс %s</string>
+    <string name="window_from_format">З %s</string>
+    <string name="window_to_format">До %s</string>
+    <string name="window_inactive_hint">Виберіть принаймні один день і різний час початку та кінця</string>
+
+    <!-- Output language -->
+    <string name="output_language_title">Мова підсумків</string>
+    <string name="output_language_auto">Як у розмові</string>
+    <string name="output_language_english">Англійська</string>
+    <string name="output_language_ukrainian">Українська</string>
+
+    <!-- Pendant settings -->
+    <string name="pendant_settings">Налаштування кулона</string>
+    <string name="led_brightness">Яскравість світлодіода</string>
+    <string name="microphone_gain">Підсилення мікрофона</string>
+    <string name="pendant_settings_note">Кулон зберігає це у власній пам\'яті; на ваш сервер нічого не надсилається</string>
+
+    <!-- Conversation extras -->
+    <string name="bookmark_content_description">Закладка</string>
+    <string name="add_a_note">Додати нотатку</string>
+    <string name="bookmark_note_title">Нотатка до закладки</string>
+    <string name="note_label">Нотатка</string>
+    <string name="bookmark_note_hint">Залиште порожнім, щоб прибрати нотатку</string>
+    <string name="who_is_this_title">Хто це?</string>
+    <string name="speaker_name_hint">Те саме ім\'я в іншого голосу об\'єднує їх в одну людину</string>
+    <string name="title_label">Заголовок</string>
+    <string name="title_hint">Залиште порожнім, щоб використати створений заголовок</string>
+    <string name="play">Відтворити</string>
+    <string name="pause">Пауза</string>
+
+    <!-- Ask tab -->
+    <string name="ask_hint">Запитайте про свої розмови</string>
+    <string name="sources">Джерела</string>
+    <string name="source_quote">«%1$s»</string>
+
+    <!-- Speech kind: marks -->
+    <string name="speech_chip_media">Медіа</string>
+    <string name="speech_chip_media_guess">Медіа?</string>
+    <string name="speech_chip_call">Дзвінок</string>
+    <string name="speech_chip_call_guess">Дзвінок?</string>
+    <string name="speech_chip_media_probably">Ймовірно, медіа</string>
+    <string name="speech_chip_call_probably">Ймовірно, дзвінок</string>
+    <string name="speech_mark_person">Тут людина</string>
+    <string name="speech_mark_media">Медіа</string>
+    <string name="speech_mark_call">Дзвінок</string>
+    <string name="speech_mark_clear">Прибрати позначку</string>
+    <string name="speech_others_media">Інші голоси — медіа</string>
+    <string name="speech_others_people">Інші голоси — люди</string>
+    <string name="speech_mark_failed">Не вдалося зберегти позначку</string>
+    <!-- Speech kind: phone context -->
+    <string name="phone_mic_channel">Мікрофон телефона</string>
+    <string name="phone_mic_recording">Мікрофон телефона записує</string>
+    <string name="phone_mic_paused">Мікрофон телефона на паузі (вимкнено звук)</string>
+    <string name="phone_mic_notification_text">Записується кожен поруч із телефоном. «Зупинити» вимикає запис.</string>
+    <string name="phone_mic_stop">Зупинити</string>
+    <string name="phone_mic_cannot_start">Мікрофон телефона не запустився: немає дозволу або мікрофон зайнятий.</string>
+    <string name="phone_mic_title">Мікрофон телефона</string>
+    <string name="phone_mic_label">Записувати мікрофоном цього телефона</string>
+    <string name="phone_mic_explanation">Записує кожного поруч із телефоном, поки це ввімкнено, з постійним сповіщенням. Типово вимкнено; Nytka ніколи не вмикає його сама, і після перезапуску воно знову вимкнене. Його аудіо йде на ваш сервер окремо від кулона й ніколи не потрапляє в розмову кулона. Вимкнення звуку теж ставить його на паузу.</string>
+    <string name="phone_mic_no_encoder">У цьому телефоні немає кодера Opus, тож він не може записувати у форматі, який приймає ваш сервер.</string>
+    <string name="phone_mic_denied">Для цього Nytka потрібні дозволи на мікрофон і сповіщення.</string>
+    <string name="phone_mic_blocked">Android більше не питає цих дозволів. Надайте мікрофон і сповіщення в налаштуваннях застосунку.</string>
+    <string name="phone_mic_failed">Зупинено: %1$s</string>
+    <string name="phone_context_title">Контекст телефона</string>
+    <string name="phone_context_label">Повідомляти сервер, коли телефон відтворює звук</string>
+    <string name="activity_context_label">Також повідомляти, коли я йду, їду чи сиджу</string>
+    <string name="activity_context_explanation">Розпізнавання активності Android позначає, коли починається і закінчується ходьба, біг, їзда на велосипеді, поїздка в транспорті чи спокій. Надсилаються лише активність і її часи. Потрібен дозвіл на фізичну активність.</string>
+    <string name="activity_context_denied">Для цього Nytka потрібен дозвіл на фізичну активність.</string>
+    <string name="activity_context_blocked">Android більше не питає дозволу на фізичну активність. Надайте його в налаштуваннях застосунку.</string>
+    <string name="now_playing_context_label">Також повідомляти, який застосунок відтворює</string>
+    <string name="now_playing_context_explanation">Поки застосунок відтворює медіа, повідомляти серверу його тип: відео, музика, подкаст, месенджер, браузер чи інше. Назва застосунку, заголовок і виконавець лишаються на телефоні. Потрібен доступ до сповіщень; сповіщення не читаються.</string>
+    <string name="now_playing_context_access">Доступ до сповіщень вимкнено, тож нічого ще не записується.</string>
+    <string name="now_playing_context_open">Надати доступ до сповіщень</string>
+    <string name="now_playing_listener_label">Nytka: який застосунок відтворює</string>
+    <string name="phone_context_explanation">Повідомляти ваш сервер, коли телефон відтворює звук через динамік, триває дзвінок, увімкнено екран або звук іде в навушники. Надсилаються лише часи, ніколи не те, що відтворювалось.</string>
+    <!-- Speech kind: review -->
+    <string name="review_speech_media">Це був телевізор чи відео?</string>
+    <string name="review_speech_call">Це був дзвінок?</string>
+
+    <!-- Speech kind: list -->
+    <string name="speech_list_hide_media">Сховати медіа</string>
+    <string name="speech_list_media_hidden">Медіа сховано</string>
+    <string name="speech_list_show_media">Показати медіа знову</string>
+    <string name="speech_list_only_media">Тут лише медіа</string>
+
+    <!-- First run (SetupStep, PermissionRow, ConsentNote) -->
+    <string-array name="first_run_step_labels">
+        <item>Крок перший із чотирьох</item>
+        <item>Крок другий із чотирьох</item>
+        <item>Крок третій із чотирьох</item>
+        <item>Крок четвертий із чотирьох</item>
+    </string-array>
+    <string name="setup_server_title">Підключіть сервер</string>
+    <string name="setup_connect">Підключити</string>
+    <string name="token_show">Показати</string>
+    <string name="token_hide">Сховати</string>
+    <string name="setup_permissions_title">Дозвольте потрібне для кулона</string>
+    <string name="permission_nearby_name">Пристрої поблизу</string>
+    <string name="permission_nearby_why">Звʼязок із кулоном через Bluetooth.</string>
+    <string name="permission_notifications_name">Сповіщення</string>
+    <string name="permission_notifications_why">Стан запису завжди на виду, поки працює Nytka.</string>
+    <string name="permission_allowed">Дозволено</string>
+    <string name="permission_not_yet">Ще не дозволено</string>
+    <string name="setup_consent_title">Люди поруч</string>
+    <string name="setup_consent_body">Прочитайте чотири пункти й поставте позначку.</string>
+    <string name="consent_point_who">Люди поруч потрапляють у запис. Попередьте їх і вимкніть кулон, якщо попросять.</string>
+    <string name="consent_point_stop">Щоб зупинити запис, вимкніть кулон. Будь-яку розмову можна видалити з вашого сервера.</string>
+    <string name="consent_point_data">Записи чекають на телефоні, доки не завантажаться на ваш сервер, а далі зберігаються на ньому.</string>
+    <string name="setup_pairing_title">З’єднайте кулон</string>
+    <string name="setup_pair">З’єднати</string>
+
+    <!-- Your voice: reading -->
+    <string name="voice_listening">Слухаю через кулон. Мікрофон телефона не використовується.</string>
+    <string name="voice_next_sentence">Наступне речення</string>
+    <string name="voice_enough">Достатньо, щоб надіслати. Більше краще, до 2 хвилин.</string>
+    <plurals name="voice_need_more">
+        <item quantity="one">Прочитайте ще %d секунду, щоб надіслати.</item>
+        <item quantity="few">Прочитайте ще %d секунди, щоб надіслати.</item>
+        <item quantity="many">Прочитайте ще %d секунд, щоб надіслати.</item>
+        <item quantity="other">Прочитайте ще %d секунди, щоб надіслати.</item>
+    </plurals>
+    <string name="speaker_you">Ви</string>
+    <string name="speaker_voice_format">Голос %1$d</string>
+    <string name="audio_unreachable">Сервер недоступний, тож аудіо не відтворюється.</string>
+    <string name="audio_follow">Стежити</string>
+    <string name="audio_back_10">Назад на 10 секунд</string>
+    <string name="audio_forward_10">Уперед на 10 секунд</string>
+    <string name="audio_back_10_label">−10</string>
+    <string name="audio_forward_10_label">+10</string>
+    <string name="audio_speed_format">%1$s×</string>
+    <string name="audio_playing_here">Відтворюється тут</string>
+    <string name="suggestion_skip">Пізніше</string>
+    <string name="suggestion_skipped">Залишено на потім</string>
+    <string name="action_undo">Скасувати</string>
+
+    <!-- Settings groups, pendant details, how people nearby know -->
+    <string name="on_this_phone">На цьому телефоні</string>
+    <string name="your_server">Ваш сервер</string>
+    <string name="developer">Розробник</string>
+    <string name="battery">Батарея</string>
+    <string name="battery_low_sentence">Менше 10%. Незабаром зарядіть кулон, інакше він перестане записувати.</string>
+    <string name="pendant_details">Про кулон</string>
+    <string name="pendant_address">Адреса</string>
+    <string name="forget_pendant_title_format">Забути «%s»?</string>
+    <string name="forget_pendant_message_format">%s буде прибрано з Nytka. Запис припиниться, а кулон доведеться спарити знову. Аудіо, що вже в черзі, все одно вивантажиться.</string>
+    <string name="token_revoked_short">Відкликано</string>
+    <string name="delete_webhook_message_format">%s більше не отримує подій, а його журнал доставок буде видалено. Це не можна скасувати.</string>
+    <string name="about_recording">Про запис</string>
+    <string name="signals_title">Як це знають люди поруч</string>
+    <string name="signals_device_omi">Кулон Omi, прошивка 3.0.x</string>
+    <string name="signals_truth">Світло ніколи не показує, що кулон записує або вимкнений. Поки телефона немає поруч, кулон і далі записує у власну пам’ять під червоним світлом, а Nytka відкидає вимкнені відрізки лише під час синхронізації. Люди поруч знають лише те, що ви їм скажете.</string>
+    <string name="signals_light_label">Світло</string>
+    <string name="signals_light_blue">Синє, постійне</string>
+    <string name="signals_light_blue_means">З’єднано з телефоном</string>
+    <string name="signals_light_red">Червоне, постійне</string>
+    <string name="signals_light_red_means">Немає з’єднання з телефоном</string>
+    <string name="signals_light_red_blink">Червоне, блимає</string>
+    <string name="signals_light_red_blink_means">Годинник кулона не встановлено</string>
+    <string name="signals_light_charging">Зелене блимає, чергуючись із синім або червоним</string>
+    <string name="signals_light_charging_means">Заряджається</string>
+    <string name="signals_light_green">Зелене, постійне</string>
+    <string name="signals_light_green_means">Заряджено</string>
+    <string name="signals_light_off">Світла немає</string>
+    <string name="signals_light_off_means">Вимкнено</string>
+    <string name="signals_light_boot">Один синій спалах, потім два зелені згасання</string>
+    <string name="signals_light_boot_means">Вмикається</string>
+    <string name="signals_button_label">Кнопка</string>
+    <string name="mute_still_hears">Цей рекордер слухає і під час вимкнення звуку. Nytka відкидає аудіо на телефоні й нічого не зберігає</string>
+    <string name="signals_button_double">Подвійне торкання</string>
+    <string name="signals_button_double_means">Вимикає або вмикає запис одним довгим дзижчанням</string>
+    <string name="signals_button_single">Одне торкання</string>
+    <string name="signals_button_single_means">Позначає момент одним коротким дзижчанням</string>
+    <string name="signals_button_hold">Утримувати 3 секунди</string>
+    <string name="signals_button_hold_means">Вимикає кулон</string>
+    <string name="signals_source_omi">З прошивки Omi (BasedHardware/omi, a82aab91e1): set_led_state() у main.c і lib/core/button.c.</string>
+    <string name="search_filter_all">Усе</string>
+    <string name="search_filter_conversations">Розмови</string>
+    <string name="search_filter_memories">Памʼять</string>
+    <string name="search_clear">Очистити пошук</string>
+    <string name="search_searching">Пошук</string>
+    <string name="search_prompt_title">Шукайте в історії</string>
+    <string name="search_prompt_body">Введіть слово або імʼя. Результати беруться з вашого сервера: розмови, спогади й люди.</string>
+    <string name="search_nothing_body_format">Жодна розмова, спогад чи людина не збігається з «%1$s». Спробуйте інше слово.</string>
+    <string name="review_empty_body">Тут зʼявляються питання, коли Nytka не певна щодо імені, голосу чи тегу.</string>
+    <string name="tag_proposal_reject_label">Не цей</string>
+    <string name="cards_heard_in_format">Звучало в розмові: %1$s</string>
+    <string name="ask_asking">Пошук у ваших розмовах…</string>
+    <string name="ask_no_answer">У ваших розмовах немає відповіді на це.</string>
+    <string name="ask_source_format">Джерело %1$d</string>
+
+    <!-- Notifications -->
+    <string name="notification_refused_prefix">"Кулон не підтримується · "</string>
+    <string name="notification_battery_prefix">"%1$d%% · "</string>
+    <plurals name="notification_queued_format">
+        <item quantity="one">%d у черзі</item>
+        <item quantity="few">%d у черзі</item>
+        <item quantity="many">%d у черзі</item>
+        <item quantity="other">%d у черзі</item>
+    </plurals>
+    <string name="notification_syncing_percent_format">" · синхронізація %1$d%%"</string>
+    <string name="notification_syncing">" · синхронізація"</string>
+    <plurals name="alert_pendant_away_format">
+        <item quantity="one">Кулон не на зв\'язку %d хвилину.</item>
+        <item quantity="few">Кулон не на зв\'язку %d хвилини.</item>
+        <item quantity="many">Кулон не на зв\'язку %d хвилин.</item>
+        <item quantity="other">Кулон не на зв\'язку %d хвилини.</item>
+    </plurals>
+    <plurals name="alert_server_unreachable_format">
+        <item quantity="one">Сервер недоступний %d хвилину. Аудіо чекає в черзі.</item>
+        <item quantity="few">Сервер недоступний %d хвилини. Аудіо чекає в черзі.</item>
+        <item quantity="many">Сервер недоступний %d хвилин. Аудіо чекає в черзі.</item>
+        <item quantity="other">Сервер недоступний %d хвилини. Аудіо чекає в черзі.</item>
+    </plurals>
+    <string name="alert_battery_low_format">Заряд кулона: %1$d%%.</string>
+    <string name="alert_queue_filling_format">Черга завантаження заповнена на %1$d%%; коли вона заповниться, найстаріше аудіо зникне першим.</string>
+
+    <!-- Developer: tokens and webhooks -->
+    <string name="no_tokens_yet">Токенів доступу ще немає. Токен дозволяє іншому інструменту читати ваш сервер Nytka</string>
+    <string name="webhook_http_format">HTTP %1$d</string>
+    <plurals name="webhook_attempts_format">
+        <item quantity="one">%d спроба</item>
+        <item quantity="few">%d спроби</item>
+        <item quantity="many">%d спроб</item>
+        <item quantity="other">%d спроби</item>
+    </plurals>
+    <string name="no_conversations_body">Мовлення зʼявляється тут за кілька хвилин після того, як його сказали.</string>
+    <string name="no_memories_body">Спогади — це сталі факти про вас, наприклад де ви працюєте чи що любите. Вони беруться з підсумованих розмов, або ви можете додати власний.</string>
+    <string name="tasks_empty_title">Немає відкритих завдань</string>
+    <string name="tasks_empty_body">Завдання, які сервер знаходить у ваших розмовах, зʼявляються тут.</string>
+    <plurals name="server_behind_format">
+        <item quantity="one">Сервер відстає: %1$d частина чекає від %2$s.</item>
+        <item quantity="few">Сервер відстає: %1$d частини чекають від %2$s.</item>
+        <item quantity="many">Сервер відстає: %1$d частин чекають від %2$s.</item>
+        <item quantity="other">Сервер відстає: %1$d частини чекають від %2$s.</item>
+    </plurals>
+    <string name="server_behind_safe">Аудіо збережено на вашому сервері. Текст зʼявиться, щойно він наздожене.</string>
+    <string name="line_save_memory">Зберегти як спогад</string>
+    <string name="line_memory_title">Зберегти цей рядок як спогад</string>
+    <string name="line_memory_saved">Збережено у Спогадах</string>
+    <string name="ask_idea_last_format">Остання розмова — %1$s</string>
+    <string name="ask_idea_promised_format">Мої обіцянки — %1$s</string>
+    <string name="ask_idea_yesterday">Що сталося вчора?</string>
+    <string name="ask_idea_open">Що в мене ще не зроблено?</string>
+
+    <!-- Transcribe on this phone -->
+    <string name="phone_transcription_title">Розпізнавати на цьому телефоні</string>
+    <string name="phone_transcription_entry_summary">Безкоштовна чернетка тексту, офлайн на телефоні</string>
+    <string name="phone_transcription_model">Модель розпізнавання</string>
+    <string name="phone_transcription_drafts">Чернетки</string>
+    <string name="phone_transcription_benchmark">Бенчмарк</string>
+    <string name="phone_transcription_unavailable">У цій збірці немає розпізнавання на телефоні. Воно є лише у збірці для Google Play: його рушій — готова нативна бібліотека, яку F-Droid не приймає.</string>
+    <string name="phone_transcription_needs_model">Спершу виберіть модель нижче, потім увімкніть це.</string>
+    <string name="phone_transcription_label">Розпізнавати на цьому телефоні</string>
+    <string name="phone_transcription_explanation">Розпізнавати мовлення ще й на телефоні, безкоштовно й офлайн. Текст лишається на телефоні як чернетка; основним записом і далі є транскрипт вашого сервера.</string>
+    <string name="phone_transcription_on_battery">Також від батареї</string>
+    <string name="phone_transcription_charging_only">Працює лише під час заряджання.</string>
+    <string name="phone_transcription_battery_format">Коли заряд %1$d%% або більше</string>
+    <string name="phone_transcription_waiting_format">Чекає близько %1$d хв аудіо</string>
+    <string name="phone_transcription_copying_format">Скопійовано %1$s. Не закривайте цей екран.</string>
+    <string name="phone_transcription_pick">Вибрати теку моделі</string>
+    <string name="phone_transcription_delete_model">Видалити модель</string>
+    <string name="phone_transcription_model_help">Застосунок ніколи не завантажує моделей. На комп\'ютері завантажте модель sherpa-onnx (Parakeet TDT 0.6B v3 int8, близько 670 МБ, — ту, що працює на вашому сервері, або меншу NeMo FastConformer, близько 110 МБ), розпакуйте, скопіюйте теку на телефон і виберіть її тут.</string>
+    <string name="phone_transcription_no_drafts">Чернеток ще немає.</string>
+    <string name="phone_transcription_delete_drafts">Видалити чернетки</string>
+    <string name="phone_transcription_drafts_note">Чернетки зберігаються на телефоні 7 днів і ніколи не вивантажуються.</string>
+    <string name="phone_transcription_benchmark_note">Вимірює модель на синтетичному записі фейкового кулона: швидкість, пам\'ять і батарею.</string>
+    <string name="phone_transcription_benchmark_run">Запустити бенчмарк</string>
+    <string name="phone_transcription_benchmark_no_battery">Не виміряно: телефон заряджається або не повідомляє струм</string>
+    <string name="phone_transcription_import_title">Скопіювати цю модель?</string>
+    <string name="phone_transcription_import_text_format">%1$s, %2$s. Вільно на телефоні: %3$s.</string>
+    <string name="phone_transcription_import_confirm">Скопіювати</string>
+    <string name="phone_transcription_no_room">На телефоні замало місця для цієї моделі.</string>
+    <string name="phone_transcription_no_model_in_folder">У цій теці немає моделі: потрібні tokens.txt і файли .onnx моделі.</string>
+    <string name="phone_transcription_import_failed">Не вдалося скопіювати модель. Спробуйте ще раз.</string>
+    <string name="phone_transcription_benchmark_failed">Бенчмарк не зміг запустити цю модель.</string>
+    <!-- Today, Timeline, Over time (server feature "today") -->
+    <string name="tab_today">Сьогодні</string>
+    <string name="tab_timeline">Хронологія</string>
+    <string name="tab_over_time">З часом</string>
+    <string name="today_part_morning">Ранок</string>
+    <string name="today_part_day">День</string>
+    <string name="today_part_evening">Вечір</string>
+    <string name="today_empty_title">На сьогодні ще нічого</string>
+    <string name="today_empty_body">Тут зʼявиться те, що важить із сьогоднішніх розмов: щонайбільше сім речей і нічого приватного.</string>
+    <string name="today_more">Ще</string>
+    <string name="item_kind_task">Завдання</string>
+    <string name="item_kind_memory">Спогад</string>
+    <string name="item_kind_note">Нотатка</string>
+    <string name="item_due_format">До %1$s</string>
+    <string name="item_actions_format">Дії для «%1$s»</string>
+    <string name="item_not_important">Не важливо</string>
+    <string name="item_where_from">Звідки це</string>
+    <string name="item_no_lines">Додано вручну: рядків немає.</string>
+    <string name="item_open_conversation">Відкрити розмову</string>
+    <string name="evidence_play">Слухати звідси</string>
+    <string name="evidence_you_sure_format">Ви · %1$d%% певності, що це ваш голос</string>
+    <string name="evidence_someone">Хтось</string>
+    <string name="evidence_not_me">Це не я</string>
+    <string name="evidence_other_person">Це сказав хтось інший</string>
+    <string name="evidence_pick_person">Хто це сказав?</string>
+    <string name="evidence_no_people">Ще немає людей з іменами. Спершу назвіть голос у розмові.</string>
+    <string name="correction_not_important">Позначено як не важливе</string>
+    <string name="correction_not_me">Позначено як не ваше</string>
+    <string name="correction_other_person">Рядок віддано цій людині</string>
+    <string name="correction_undone">Повернуто</string>
+    <string name="timeline_previous">Попередній день</string>
+    <string name="timeline_next">Наступний день</string>
+    <string name="timeline_back_to_today">До сьогодні</string>
+    <string name="timeline_empty_title">Цього дня нічого не чули</string>
+    <string name="timeline_empty_body">Сцени зʼявляться тут, щойно кулон щось почує, а сервер це прочитає.</string>
+    <plurals name="timeline_fragments">
+        <item quantity="one">%d короткий уривок</item>
+        <item quantity="few">%d короткі уривки</item>
+        <item quantity="many">%d коротких уривків</item>
+        <item quantity="other">%d короткого уривка</item>
+    </plurals>
+    <string name="timeline_private_format">Приватне · %1$s. Торкніться, щоб показати.</string>
+    <string name="timeline_all_conversations">Усі розмови</string>
+    <string name="timeline_vital">Важливе</string>
+    <string name="timeline_event_joined_format">%1$s приєднується</string>
+    <string name="timeline_event_joined_someone">Хтось приєднується</string>
+    <string name="timeline_event_left_format">%1$s йде</string>
+    <string name="timeline_event_left_someone">Хтось іде</string>
+    <string name="timeline_event_media_started">Почалося відтворення</string>
+    <string name="timeline_event_media_started_format">Почалося відтворення · %1$s</string>
+    <string name="timeline_event_media_stopped">Відтворення закінчилося</string>
+    <string name="timeline_event_media_stopped_format">Відтворення закінчилося · %1$s</string>
+    <string name="timeline_event_call_started">Почався дзвінок</string>
+    <string name="timeline_event_call_started_format">Почався дзвінок · %1$s</string>
+    <string name="timeline_event_call_ended">Дзвінок закінчився</string>
+    <string name="timeline_event_call_ended_format">Дзвінок закінчився · %1$s</string>
+    <string name="timeline_event_silence_format">Тиша %1$d хв</string>
+    <string name="timeline_event_silence">Тиша якийсь час</string>
+    <string name="timeline_event_alone">Ви були самі</string>
+    <string name="over_time_days_format">Почуто %1$d з %2$d днів</string>
+    <string name="over_time_trusted_format">Закономірностям можна вірити після %1$d днів із записом. Тут нічого робити не треба: усе заповниться, поки ви носите кулон.</string>
+    <plurals name="over_time_needs_days">
+        <item quantity="one">Потрібен ще %d день</item>
+        <item quantity="few">Потрібні ще %d дні</item>
+        <item quantity="many">Потрібно ще %d днів</item>
+        <item quantity="other">Потрібно ще %d дня</item>
+    </plurals>
+    <string name="over_time_needs_format">Потрібно ще %1$d: %2$s</string>
+    <string name="over_time_baseline_format">Зазвичай: %1$s</string>
+    <string name="over_time_empty_title">Закономірностей ще немає</string>
+    <string name="over_time_empty_body">Вони відкриваються, коли набирається більше днів із записом.</string>
+    <string name="item_kind_marked_format">%1$s · Ви позначили</string>
+    <string name="item_marked_at_format">Ви позначили це дотиком до кулона о %1$s.</string>
+    <string name="earlier_title">Раніше</string>
+    <string name="earlier_same_subject">Та сама тема</string>
+    <string name="topics_title">Теми</string>
+    <string name="topics_filter">Фільтр за назвою</string>
+    <string name="topics_kind_tags">Теги</string>
+    <string name="topics_kind_people">Люди</string>
+    <string name="topics_empty_title">Тем ще немає</string>
+    <string name="topics_empty_body">Тема зʼявляється, щойно сервер бачить той самий тег чи людину в кількох розмовах.</string>
+    <string name="topic_commitments">Відкриті обіцянки</string>
+    <string name="topic_moments_title">Моменти</string>
+    <plurals name="topic_moments">
+        <item quantity="one">%d момент</item>
+        <item quantity="few">%d моменти</item>
+        <item quantity="many">%d моментів</item>
+        <item quantity="other">%d моменту</item>
+    </plurals>
+    <plurals name="topic_open_commitments">
+        <item quantity="one">%d відкрита обіцянка</item>
+        <item quantity="few">%d відкриті обіцянки</item>
+        <item quantity="many">%d відкритих обіцянок</item>
+        <item quantity="other">%d відкритої обіцянки</item>
+    </plurals>
+    <string name="rollup_week">Тиждень</string>
+    <string name="rollup_month">Місяць</string>
+    <string name="rollup_year">Рік</string>
+    <string name="rollup_all">Увесь час</string>
+    <string name="rollup_changes">Що змінилося</string>
+    <string name="rollup_sources_format">З %1$s і %2$s</string>
+    <plurals name="rollup_conversations">
+        <item quantity="one">%d розмови</item>
+        <item quantity="few">%d розмов</item>
+        <item quantity="many">%d розмов</item>
+        <item quantity="other">%d розмови</item>
+    </plurals>
+    <plurals name="rollup_digests">
+        <item quantity="one">%d денного підсумку</item>
+        <item quantity="few">%d денних підсумків</item>
+        <item quantity="many">%d денних підсумків</item>
+        <item quantity="other">%d денного підсумку</item>
+    </plurals>
+    <string name="rollup_previous">Раніший підсумок</string>
+    <string name="rollup_next">Пізніший підсумок</string>
+    <string name="rollup_empty">Підсумку за цей період ще немає.</string>
+</resources>

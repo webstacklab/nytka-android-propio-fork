@@ -1,0 +1,971 @@
+<resources>
+    <!-- App -->
+    <string name="app_name" translatable="false">Nytka</string>
+
+    <!-- Common -->
+    <string name="action_back">Back</string>
+    <string name="action_search">Search</string>
+    <string name="action_more">More</string>
+    <string name="action_retry">Retry</string>
+    <string name="ask_empty">Ask a question about your conversations. The answer cites the conversations it comes from.</string>
+    <string name="list_loading">Loading</string>
+    <string name="list_error_safe">Your recordings are not affected.</string>
+    <string name="list_offline_title">Offline</string>
+    <string name="list_offline_body">Recordings stay on this phone and upload when your server is back. Pull down to try again.</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_create">Create</string>
+    <string name="action_done">Done</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_allow">Allow</string>
+    <string name="open_settings">Open settings</string>
+    <string name="action_show_more">Show more</string>
+    <string name="hide_done_tasks">Hide done tasks</string>
+    <string name="show_done_tasks">Show done tasks</string>
+    <string name="nothing_done_yet">Nothing done yet</string>
+    <string name="set">Set</string>
+    <string name="not_set">Not set</string>
+    <string name="testing">Testing…</string>
+    <string name="continue_action">Continue</string>
+    <string name="i_understand">I understand</string>
+    <string name="regenerate_summary">Regenerate summary</string>
+    <string name="raw_transcription">Raw transcription</string>
+    <string name="summary">Summary</string>
+    <string name="tasks">Tasks</string>
+    <string name="has_bookmarks_content_description">Has bookmarks</string>
+
+    <!-- Server notices -->
+    <string name="server_needs_update">This server needs an update</string>
+    <string name="app_needs_admin_token">The app needs an admin token</string>
+    <string name="item_no_longer_exists">This item no longer exists</string>
+
+    <!-- Developer -->
+    <string name="developer_mode">Developer mode</string>
+    <string name="developer_mode_title">Developer mode</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="packets_per_second_format">Packets: %.1f per second</string>
+    <string name="lost_percent_format">Lost: %.2f%% (under 1%% is healthy)</string>
+    <string name="frames_dropped">Frames dropped: %d</string>
+    <string name="frames_this_session">Frames this session: %d</string>
+    <string name="queue_and_upload">Queue and upload</string>
+    <string name="queue_mb_format">Queue: %.1f MB</string>
+    <string name="sealed_chunks_and_unsealed_format">Sealed chunks: %1$d, frames not yet sealed: %2$d</string>
+    <string name="chunks_dropped_at_cap">Chunks dropped at the cap: %d</string>
+    <string name="uploaded_this_run">Uploaded this run: %d</string>
+    <string name="last_upload_none">Last upload: none</string>
+    <string name="server">Server</string>
+    <string name="check_status">Check status</string>
+    <string name="server_settings">Server settings</string>
+    <string name="access_tokens">Access tokens</string>
+    <string name="webhooks">Webhooks</string>
+    <string name="testing_section">Testing</string>
+    <string name="fake_pendant_label">Fake pendant (replays a bundled recording)</string>
+    <string name="high_priority_connection_label">Request high-priority connection</string>
+    <string name="save_next_60_seconds">Save the next 60 seconds of frames</string>
+    <string name="copy_debug_report">Copy debug report</string>
+    <string name="diagnostics">Diagnostics</string>
+    <string name="diagnostics_samples_format">%d samples kept for 7 days, one every 10 seconds while capture runs</string>
+    <string name="export_diagnostics">Export diagnostics</string>
+
+    <!-- Server settings -->
+    <string name="server_settings_title">Server settings</string>
+    <string name="saved_server_values">Saved. The server uses the new values from its next job</string>
+    <string name="set_by_server_env">Set by the server\'s environment</string>
+    <string name="default_with_empty">Default: %s. Empty restores it</string>
+
+    <!-- Tokens -->
+    <string name="access_tokens_title">Access tokens</string>
+    <string name="create_token">Create token</string>
+    <string name="revoke">Revoke</string>
+    <string name="name">Name</string>
+    <string name="token_name_label">Name</string>
+
+    <!-- Webhooks -->
+    <string name="webhooks_title">Webhooks</string>
+
+    <!-- Conversations -->
+    <string name="conversations_title">Conversations</string>
+    <string name="no_conversations_yet">No conversations yet</string>
+    <string name="summary_failed">Summary failed</string>
+    <string name="summarizing">Summarizing</string>
+    <string name="time_range_and_length_format">%1$s · %2$s</string>
+    <plurals name="bookmarks_count_format">
+        <item quantity="one">%d bookmark</item>
+        <item quantity="other">%d bookmarks</item>
+    </plurals>
+    <string name="back_content_description">Back</string>
+    <string name="more_content_description">More</string>
+    <string name="search_content_description">Search</string>
+    <string name="has_bookmarks">Has bookmarks</string>
+
+    <!-- Conversation screen -->
+    <string name="summary_card_title">Summary</string>
+    <string name="tasks_card_title">Tasks</string>
+    <string name="task_save_failed">The task could not be saved</string>
+    <string name="summary_not_made_now">No summary can be made now: the conversation is still open, or the server has no language model set up</string>
+    <string name="me">Me</string>
+
+    <!-- Search -->
+    <string name="search_title">Search</string>
+    <string name="search_hint">Search conversations and memories</string>
+    <string name="nothing_found">Nothing found</string>
+
+    <!-- First run -->
+    <string name="server_step_description">Your Nytka server\'s address and token, from its .env file</string>
+    <string name="server_url_hint">Server URL, e.g. https://nytka.example.com</string>
+    <string name="token_hint">Token</string>
+    <string name="private_network_label">Private network (allow plain HTTP)</string>
+    <string name="private_network_warning">Plain HTTP sends audio unencrypted. Use it only on a VPN or tailnet you trust</string>
+    <string name="permissions_description">Nytka needs the nearby-devices permission to reach the pendant, and notifications to show that it is recording. It never uses the phone\'s microphone</string>
+    <string name="permissions_denied_nearby">Without nearby devices Nytka cannot reach the pendant. Tap Allow to be asked again</string>
+    <string name="permissions_blocked_nearby">Without nearby devices Nytka cannot reach the pendant. If Android does not ask again, allow it in the system settings for Nytka, then come back and tap Allow</string>
+    <string name="scan_qr_code">Scan QR code</string>
+    <string name="scan_qr_code_description">Nytka uses the camera only to read the QR code your server shows, to fill in its address and token. It never takes a photo or records video</string>
+    <string name="scan_qr_code_prompt">Point the camera at your server\'s QR code</string>
+    <string name="scan_qr_code_denied">Without the camera Nytka cannot scan the code. Tap Scan QR code to be asked again, or type the address and token above</string>
+
+    <!-- Tasks -->
+
+    <!-- Device -->
+    <string name="device_title">Device</string>
+    <string name="pendant">Pendant</string>
+    <string name="no_pendant_paired">No pendant paired</string>
+    <string name="connected">Connected</string>
+    <string name="connecting">Connecting…</string>
+    <string name="disconnected">Not connected</string>
+    <string name="battery_percent_format">Battery %d%%</string>
+    <string name="firmware_format">Firmware %s</string>
+    <string name="pair_pendant">Pair pendant</string>
+    <string name="forget">Forget</string>
+    <string name="mute">Mute</string>
+    <string name="people">People</string>
+    <string name="people_description">People has its own tab</string>
+    <string name="about">About</string>
+    <plurals name="taps_to_developer_format">
+        <item quantity="one">%d more tap for developer mode</item>
+        <item quantity="other">%d more taps for developer mode</item>
+    </plurals>
+    <string name="about_affiliation">An independent project for the Omi pendant; not affiliated with Based Hardware</string>
+    <string name="pairing_chooser_no_pendant">The chooser returned no pendant</string>
+    <string name="delete_conversation_title">Delete this conversation?</string>
+    <string name="delete_conversation_message">Its transcript and audio are deleted from your server. This cannot be undone</string>
+    <string name="local_network_blocked_message">If this server is on your local network, Android blocks it until you allow Nearby devices for Nytka</string>
+    <string name="people_title">People</string>
+    <string name="people_section">People</string>
+    <string name="unnamed_voices_section">Unnamed voices</string>
+    <string name="no_people_yet">Nobody is named yet. Tap a voice below, or a speaker in a conversation</string>
+    <string name="no_unnamed_voices">No unnamed voices</string>
+
+    <!-- Firmware notice -->
+    <string name="firmware_check_label">Check for new pendant firmware</string>
+    <string name="firmware_check_explanation">At most once a day, while this screen shows a connected Omi pendant, Nytka asks GitHub for Omi\'s newest firmware release. GitHub sees your IP address, as any website would; nothing about you, the pendant or your server is sent. Nytka only tells you: it never installs firmware.</string>
+    <string name="firmware_available_format">Firmware %1$s is available (this pendant has %2$s).</string>
+    <string name="firmware_how_to_update">How to update</string>
+
+    <!-- Segment marks -->
+    <string name="segment_mark_me">This is me</string>
+    <string name="segment_mark_not_me">This is not me</string>
+    <string name="segment_mark_clear">Clear</string>
+    <string name="segment_source_marked">marked</string>
+    <string name="segment_source_voice">voice</string>
+    <string name="segment_source_provider">provider</string>
+
+    <!-- Your voice -->
+    <string name="voice_title">Your voice</string>
+    <string name="voice_entry_summary">Teach Nytka your voice, so it marks the lines you said as yours.</string>
+    <string name="voice_entry_button">Your voice</string>
+    <string name="voice_loading">Reading the server…</string>
+    <string name="voice_not_enrolled">No voice is enrolled yet. Nytka uses the transcription service\'s labels until you enroll.</string>
+    <string name="voice_enrolled_at">Enrolled on %s</string>
+    <string name="voice_updated_at">Voiceprint last changed on %s</string>
+    <string name="voice_samples">Samples: %d</string>
+    <plurals name="voice_learned">
+        <item quantity="one">Learned from %d more segment of yours since</item>
+        <item quantity="other">Learned from %d more segments of yours since</item>
+    </plurals>
+    <string name="voice_no_model">The server has no speaker model installed, so it cannot learn a voice.</string>
+    <string name="voice_languages">Which languages do you speak?</string>
+    <string name="voice_language_uk">Ukrainian</string>
+    <string name="voice_language_ru">Russian</string>
+    <string name="voice_language_en">English</string>
+    <string name="voice_how">Wear the pendant as usual and read the sentences aloud in a quiet place, at your normal pace. Read for at least 30 seconds in all: with one language, read its sentences twice. While you read, the pendant\'s audio goes to the enrollment and not into a conversation.</string>
+    <string name="voice_enroll">Enroll</string>
+    <string name="voice_reenroll">Re-enroll</string>
+    <string name="voice_add_more">Add more</string>
+    <string name="voice_add_more_hint">Re-enroll starts over. Add more blends a new reading into your voiceprint, for example for another language.</string>
+    <string name="voice_reset">Forget what it learned</string>
+    <string name="voice_forget">Forget my voice</string>
+    <string name="voice_read_aloud">Read aloud</string>
+    <string name="voice_elapsed">%1$d s of %2$d s</string>
+    <string name="voice_pendant_silent">The pendant is not sending audio. Connect it and unmute it.</string>
+    <string name="voice_full">The 120 second limit is reached. Send the reading.</string>
+    <string name="voice_send">Send</string>
+    <string name="voice_sending">Sending…</string>
+    <string name="voice_forget_title">Forget your voice?</string>
+    <string name="voice_forget_text">Nytka deletes your voiceprint, every segment fingerprint and the labels made from them. Lines go back to the transcription service\'s labels. Your own \"this is me\" marks stay.</string>
+    <string name="voice_forget_confirm">Forget</string>
+
+    <!-- Your voice: results -->
+    <plurals name="voice_speech_seconds">
+        <item quantity="one">%d second</item>
+        <item quantity="other">%d seconds</item>
+    </plurals>
+    <plurals name="voice_sample_count">
+        <item quantity="one">%d sample</item>
+        <item quantity="other">%d samples</item>
+    </plurals>
+    <string name="voice_done">Enrolled: %1$s of speech, %2$s.</string>
+    <string name="voice_too_little_speech">Nytka heard only %1$s of speech and needs at least 20 seconds. Read the sentences again, a little longer, with the pendant close.</string>
+    <string name="voice_too_few_samples">The speech was too short to make 3 samples. Read for longer, without long pauses.</string>
+    <string name="voice_samples_disagree">The samples do not sound like one voice. Record again somewhere quiet, with nobody else talking.</string>
+    <string name="voice_refused">The server could not use this reading. Record again.</string>
+    <string name="voice_too_long">The reading is longer than 120 seconds. Record again and send it sooner.</string>
+    <string name="voice_unreadable">The server could not read the audio. Record again.</string>
+    <string name="voice_other_model">Your voiceprint was made by another speaker model. Use Re-enroll to start over.</string>
+    <string name="voice_not_recording">The pendant is not sending audio. Connect it and unmute it, then start again.</string>
+    <string name="voice_nothing_recorded">Nothing was recorded. Check that the pendant is connected and unmuted.</string>
+    <string name="voice_forgotten">Your voice is forgotten.</string>
+    <string name="voice_reset_done">Back to the voice you enrolled.</string>
+
+    <!-- Your voice: prompts, in the language they are read in, so never translated -->
+    <string-array name="voice_prompts_uk" translatable="false">
+        <item>Щоранку я п\'ю каву на балконі й дивлюся, як місто повільно прокидається.</item>
+        <item>Минулого літа ми їздили до Львова, гуляли старими вуличками та їли гарячі сирники.</item>
+        <item>Нагадай мені в четвер зателефонувати бабусі й забрати з пошти посилку від друга.</item>
+    </string-array>
+    <string-array name="voice_prompts_ru" translatable="false">
+        <item>Вчера вечером мы долго гуляли по набережной и спорили о новых фильмах.</item>
+        <item>Если завтра будет дождь, я останусь дома, сварю борщ и почитаю интересную книгу.</item>
+        <item>Пожалуйста, перешли мне счёт за электричество до пятницы, чтобы я успел всё оплатить.</item>
+    </string-array>
+    <string-array name="voice_prompts_en" translatable="false">
+        <item>The weather changed so quickly that we had to wait under the old bridge for the rain to pass.</item>
+        <item>I usually start my morning with a short walk, a strong coffee and a quick look at my calendar.</item>
+        <item>Could you remind me to call the dentist on Thursday and pick up fresh vegetables on the way home?</item>
+    </string-array>
+
+    <!-- People: tab and list -->
+    <string name="tab_conversations">Conversations</string>
+    <string name="tab_tasks">Tasks</string>
+    <string name="tab_memories">Memories</string>
+    <string name="tab_people">People</string>
+    <string name="tab_ask">Ask</string>
+    <string name="action_close">Close</string>
+    <string name="last_seen_today_format">Today %1$s</string>
+    <string name="last_seen_yesterday">Yesterday</string>
+    <string name="people_last_heard_format">Heard %1$s</string>
+    <string name="people_never_heard">Not heard yet</string>
+    <string name="people_last_heard_unknown">unknown</string>
+    <string name="unnamed_voice_line_format">%1$s · last heard %2$s</string>
+    <plurals name="people_fact_count">
+        <item quantity="one">%d fact</item>
+        <item quantity="other">%d facts</item>
+    </plurals>
+    <plurals name="people_line_count">
+        <item quantity="one">%d line</item>
+        <item quantity="other">%d lines</item>
+    </plurals>
+    <string name="people_unknown_voice">Unknown voice</string>
+    <string name="people_name_label">Name</string>
+    <string name="people_merge_action">Merge into another person</string>
+    <string name="people_merge_title_format">Merge %1$s into</string>
+    <string name="people_merge_nobody">There is nobody else to merge into.</string>
+    <string name="people_delete_title_format">Delete %1$s?</string>
+    <string name="people_delete_text">Their lines stay, but show an unknown voice again. Deleting the voice model as well removes the stored voiceprint from the transcription service, so the voice is no longer recognized. This cannot be undone.</string>
+    <string name="people_delete_and_forget">Delete and remove voice model</string>
+    <string name="people_delete_keep_model">Delete, keep voice model</string>
+    <string name="people_renamed_format">Renamed to %1$s.</string>
+    <string name="people_voice_named_format">Named the voice %1$s.</string>
+    <string name="people_merged_format">Merged %1$s into %2$s.</string>
+    <string name="people_deleted_format">Deleted %1$s.</string>
+    <string name="people_deleted_voice_model_format">Deleted %1$s and their voice model.</string>
+    <string name="people_deleted_voice_model_stays_format">Deleted %1$s, but the voice model could not be removed.</string>
+    <string name="people_name_taken_format">Someone is already called %1$s.</string>
+    <!-- People: consent chime -->
+    <string name="consent_chime_title">Consent chime</string>
+    <string name="consent_chime_label">Chime while recording</string>
+    <string name="consent_chime_interval_format">Every %d minutes</string>
+    <string name="consent_chime_explanation">A short sound from the phone tells people nearby that the pendant is recording. It does not use the microphone. It follows the notification volume, so you will not hear it when the phone is on silent or Do Not Disturb blocks notifications.</string>
+
+    <!-- People: meeting briefs (A-P8) -->
+    <string name="briefs_title">Meeting briefs</string>
+    <string name="briefs_label">Notify me of meeting briefs</string>
+    <string name="briefs_explanation">When your calendar has a meeting with someone you named, your server writes a short brief. Nytka checks every 15 minutes and posts a notification. The lock screen shows no names or facts.</string>
+    <string name="briefs_no_feed">Your server has no calendar feed</string>
+    <string name="briefs_permission_denied">Without notifications Nytka cannot show a brief. Switch on again to be asked</string>
+    <string name="briefs_permission_blocked">Without notifications Nytka cannot show a brief. If Android does not ask again, allow notifications in the system settings for Nytka, then switch on again</string>
+    <string name="quiet_day_channel">Audio level</string>
+    <string name="quiet_day_title">Speech today was much quieter than usual</string>
+    <string name="quiet_day_text_db">About %1$d dB quieter than your usual. Check how the pendant is worn: on a table, in a pocket or worn low, it hears you less.</string>
+    <string name="quiet_day_text_share">%1$d%% of today\'s speech was very quiet. Check how the pendant is worn: on a table, in a pocket or worn low, it hears you less.</string>
+    <string name="brief_channel_name">Meeting briefs</string>
+    <string name="brief_title">Brief: %1$s</string>
+
+    <!-- Location tags (NYTKA-62) -->
+    <string name="location_tags_title">Location tags</string>
+    <string name="location_tags_label">Tag conversations with a coarse place</string>
+    <string name="location_tags_explanation">Nytka reads a coarse location when a capture session starts and, once your server has a conversation for it, adds the name of a saved place or a city-level label as a tag. Your exact coordinates never leave the phone.</string>
+    <string name="location_tags_permission_denied">Without location Nytka cannot tag conversations. Switch on again to be asked</string>
+    <string name="location_tags_permission_blocked">Without location Nytka cannot tag conversations. If Android does not ask again, allow location in the system settings for Nytka, then switch on again</string>
+    <string name="location_tags_place_name">Place name</string>
+    <string name="location_tags_add_place">Save current place</string>
+    <string name="location_tags_remove_place">Remove</string>
+    <string name="brief_starts_at">Starts at %1$s</string>
+    <string name="brief_public_title">A meeting brief is ready</string>
+
+    <!-- Nudges -->
+    <string name="nudges_title">Nudges</string>
+    <string name="nudges_label">Notify me of nudges</string>
+    <string name="nudges_explanation">Your server tells Nytka when a commitment is due within a day, when your evening recap is ready, when an insight unlocks and when a day differs from your usual. Nytka checks every 15 minutes. The lock screen shows no text.</string>
+    <string name="nudges_permission_denied">Without notifications Nytka cannot show a nudge. Switch on again to be asked</string>
+    <string name="nudges_permission_blocked">Without notifications Nytka cannot show a nudge. If Android does not ask again, allow notifications in the system settings for Nytka, then switch on again</string>
+    <string name="nudge_channel_name">Nudges</string>
+    <string name="nudge_public_title">A nudge from Nytka</string>
+
+    <!-- People: person page -->
+    <string name="person_note_title">Note</string>
+    <string name="person_note_label">Your note</string>
+    <string name="person_note_hint">Only you write this. The model on your server never reads or changes it.</string>
+    <string name="person_note_counter_format">%1$d of %2$d</string>
+    <string name="person_note_saved">Note saved.</string>
+    <string name="person_facts_title">Facts</string>
+    <string name="person_no_facts">No facts yet</string>
+    <string name="person_fact_add">Add a fact</string>
+    <string name="person_fact_edit">Edit fact</string>
+    <string name="person_fact_label">Fact</string>
+    <string name="person_fact_exists">They already have this fact</string>
+    <string name="person_basis_said">They said</string>
+    <string name="person_basis_about">Said about them</string>
+    <string name="person_basis_mentioned">Mentioned</string>
+    <string name="person_basis_user">Added by you</string>
+    <string name="person_tasks_title">Open tasks</string>
+    <string name="person_ledger_title">Promises</string>
+    <string name="person_ledger_by_me">You owe them</string>
+    <string name="person_ledger_to_me">They owe you</string>
+    <string name="person_ledger_none">Nothing open</string>
+    <string name="person_ledger_done_format">Done (%1$d)</string>
+    <string name="person_ledger_hide_done">Hide done</string>
+    <string name="person_no_tasks">Nothing is owed to them</string>
+    <string name="person_conversations_title">Conversations</string>
+    <string name="person_no_conversations">No conversations yet</string>
+    <string name="person_conversation_untitled">Untitled conversation</string>
+    <string name="people_needs_answer">Needs you</string>
+    <string name="person_forget_action">Forget this person</string>
+    <string name="person_forget_title_format">Forget %1$s?</string>
+    <string name="person_forget_text">This removes the person and what Nytka built from their lines: who spoke (their lines show an unknown voice again), the facts about them, memories, tasks and notes that cite only them, voiceprints here and in the transcription service, tags, and their topic page. Conversations and other people\'s lines stay. This cannot be undone.</string>
+    <string name="person_forgotten_format">Forgot %1$s. Lines unattributed: %2$d · facts: %3$d · memories, tasks and notes: %4$d · voiceprints: %5$d</string>
+    <string name="person_forget_confirm">Forget</string>
+    <string name="person_voice_print_none">No voice print yet. It will stay on your server</string>
+    <plurals name="person_voice_print">
+        <item quantity="one">Voice print on your server, from %d line</item>
+        <item quantity="other">Voice print on your server, from %d lines</item>
+    </plurals>
+    <string name="memory_forgotten">Forgotten. It is removed from your server</string>
+    <string name="memory_forget_named_format">Forget this memory: %1$s</string>
+    <string name="memory_edit_named_format">Edit this memory: %1$s</string>
+    <string name="memories_group_today">Today</string>
+    <string name="memories_group_week">This week</string>
+    <string name="memories_group_month">This month</string>
+    <string name="memories_group_earlier">Earlier</string>
+    <string name="person_merge_action">Merge into…</string>
+
+    <!-- People: name suggestions in conversations (A-P6) -->
+    <string name="suggestion_banner_format">%1$s may be %2$s</string>
+    <string name="suggestion_unknown_voice">A voice</string>
+    <string name="suggestion_accept">Accept</string>
+    <string name="suggestion_reject_format">Not %1$s</string>
+    <string name="accept_all_format">Accept all %1$d</string>
+    <plurals name="accept_all_description">
+        <item quantity="one">Accept %1$d suggestion for %2$s</item>
+        <item quantity="other">Accept all %1$d suggestions for %2$s</item>
+    </plurals>
+    <plurals name="accept_all_added">
+        <item quantity="one">Added %1$d voice to %2$s.</item>
+        <item quantity="other">Added %1$d voices to %2$s.</item>
+    </plurals>
+    <plurals name="accept_all_skipped">
+        <item quantity="one">%1$d skipped.</item>
+        <item quantity="other">%1$d skipped.</item>
+    </plurals>
+    <string name="accept_all_disagree">These suggestions disagree. Accept them one by one.</string>
+    <string name="suggestion_failed">The answer could not be saved.</string>
+    <string name="open_person">Open this person</string>
+    <!-- People: review inbox (A-P5) -->
+    <string name="review_title">Review</string>
+    <string name="review_inbox_content_description">Review inbox</string>
+    <string name="review_empty">Nothing is waiting for your answer.</string>
+    <string name="review_someone">someone</string>
+    <string name="review_clip_expired">The audio is past retention.</string>
+    <string name="review_unknown_speaker">Someone</string>
+    <string name="auto_named_title">Named for you</string>
+    <string name="auto_named_body">Nytka named these voices itself. Undo any that are wrong.</string>
+    <string name="auto_named_card_format">Named %1$s</string>
+    <string name="auto_named_marker">named for you</string>
+    <string name="auto_named_undo_format">Undo the name %1$s</string>
+    <string name="auto_named_undone_format">Took back the name %1$s.</string>
+    <string name="auto_named_already_undone">This name was already taken back.</string>
+    <string name="review_context_line_format">%1$s: %2$s</string>
+    <string name="review_name_question_format">Is this %1$s?</string>
+    <string name="review_label_yours">Did you say this?</string>
+    <string name="review_label_other">Is this someone else?</string>
+    <string name="review_similarity_format">%1$d%% match</string>
+    <string name="review_yes">Yes</string>
+    <string name="review_no">No</string>
+    <string name="review_not_them">Not them</string>
+    <string name="review_already_answered">This was already answered.</string>
+    <!-- People: cards (A-P4) -->
+    <string name="cards_group_title">Who is this?</string>
+    <string name="cards_match_title_format">Is this %1$s?</string>
+    <string name="cards_play_clip">Play clip</string>
+    <string name="cards_stop_clip">Stop clip</string>
+    <string name="cards_yes">Yes</string>
+    <string name="cards_not_them">Not them</string>
+    <string name="cards_not_person">Not a person</string>
+    <string name="cards_skip">Skip</string>
+    <string name="cards_clip_gone">The audio of this card is gone.</string>
+    <string name="cards_clip_failed">The clip could not be played.</string>
+    <!-- People: settings (A-P7) -->
+    <string name="people_settings_title">People settings</string>
+    <string name="people_voice_matching_duty">Recording people without their consent is illegal in some places. Grouping voices keeps a voice model of each person you name; turn it on only where you may.</string>
+    <string name="people_auto_apply_note">Nytka names a voice itself when it hears a name with at least people.autoApplyConfidence (0.5 to 1). Each one shows under Named for you in the review inbox, with Undo.</string>
+    <string name="voice_models_title">Voice models in Nytka</string>
+    <string name="voice_models_explanation">Nytka keeps voice groups and a voiceprint for each person you named, on your server. This deletes all of them. It does not touch the voice models the transcription service keeps; to remove one of those, delete the person and choose to remove the voice model.</string>
+    <string name="voice_models_delete">Delete all voice groups and voiceprints</string>
+    <string name="voice_models_confirm_title">Delete all voice groups and voiceprints?</string>
+    <string name="voice_models_confirm_text">Your server deletes every voice group, every voiceprint of a named person and every voice match waiting in the review inbox. People, names and lines stay, but Nytka no longer recognizes anyone by voice until you turn voice matching on and name voices again. This cannot be undone.</string>
+    <string name="voice_models_confirm">Delete all</string>
+    <string name="voice_models_deleted">Deleted every voice group and voiceprint.</string>
+    <!-- Tags: chips -->
+    <string name="tags_add">+ Tag</string>
+    <string name="tag_remove_format">Remove tag %1$s</string>
+    <string name="tags_more_format">+%1$d</string>
+    <string name="tag_sheet_title">Add a tag</string>
+    <string name="tag_field_label">Tag</string>
+    <string name="tags_in_use">Tags in use</string>
+    <string name="tag_invalid">Use letters, digits, - or _ (up to 32)</string>
+    <string name="tag_too_many">This item has 20 tags.</string>
+    <!-- Tags: filter -->
+    <string name="tag_filter_action">Tag</string>
+    <string name="tag_filter_title">Filter by tag</string>
+    <string name="tag_filter_none">No tags to filter by.</string>
+    <string name="tag_filter_chip_format">Tag: %1$s</string>
+    <string name="tag_filter_clear_format">Clear tag filter %1$s</string>
+    <string name="tag_filter_empty_format">Nothing tagged %1$s</string>
+    <!-- Tags: proposals -->
+    <string name="tags_suggested">Suggested tags</string>
+    <string name="tag_proposal_accept_format">Add %1$s</string>
+    <string name="tag_proposal_reject_format">Not this: %1$s</string>
+    <string name="review_tag_conversation_format">Tag this conversation %1$s?</string>
+    <string name="review_tag_person_format">Tag %1$s %2$s?</string>
+    <string name="review_this_person">this person</string>
+    <!-- Tags: roles -->
+    <string name="role_suggestion_role_format">%1$s may be the %2$s</string>
+    <string name="role_suggestion_name_role_format">%1$s may be %2$s, the %3$s</string>
+    <string name="role_accept_format">Add as %1$s</string>
+    <string name="role_reject">Not that</string>
+    <string name="review_role_question_format">Is this the %1$s?</string>
+    <string name="review_name_role_question_format">Is this %1$s, the %2$s?</string>
+    <string name="name_not_known">Name not known yet</string>
+    <string name="action_add_name">Add name</string>
+    <string name="role_merged_format">Merged with %1$s: that name was already in the list.</string>
+
+    <!-- More common -->
+    <string name="action_add">Add</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_discard">Discard</string>
+    <string name="action_discard_ellipsis">Discard…</string>
+    <string name="action_import">Import</string>
+    <string name="action_ok">OK</string>
+    <string name="action_ask">Ask</string>
+    <string name="action_bookmark">Bookmark</string>
+    <string name="unknown">Unknown</string>
+    <string name="never">never</string>
+    <string name="unmute">Unmute</string>
+    <string name="settings">Settings</string>
+    <string name="arrives_in_later_version">Arrives in a later version</string>
+
+    <!-- Status and tabs -->
+    <string name="muted">Muted</string>
+    <string name="recording">Recording</string>
+    <string name="capture_off">Recording off</string>
+    <string name="capture_waiting">Waiting for pendant</string>
+    <string name="capture_sentence_recording">Recording from pendant</string>
+    <string name="capture_sentence_muted">Muted. Nothing is recorded</string>
+    <string name="capture_sentence_waiting">Waiting for pendant. Nothing is recorded</string>
+    <string name="capture_sentence_off">Recording off</string>
+    <string name="capture_open_device">Open device and settings</string>
+    <plurals name="needs_you_format">
+        <item quantity="one">%d needs you</item>
+        <item quantity="other">%d need you</item>
+    </plurals>
+    <string name="action_open">Open</string>
+    <string name="appearance">Appearance</string>
+    <string name="wallpaper_colors_label">Match wallpaper colours</string>
+    <string name="wallpaper_colors_explanation">Buttons and surfaces follow your wallpaper. Recording, questions that need you and failures keep their colours.</string>
+    <string name="font_licenses">Font licences</string>
+    <string name="pendant_battery_format">Pendant battery: %s</string>
+    <string name="server_line_format">Server: %s</string>
+    <string name="queued_chunks_format">Queued chunks: %d</string>
+    <string name="recording_channel">Recording</string>
+    <string name="alerts_channel">Alerts</string>
+    <string name="capture_widget_description">Recording or muted, pendant battery and the upload queue, on your home screen</string>
+
+    <!-- Webhooks screen -->
+    <string name="webhook_title">Webhook</string>
+    <string name="add_webhook">Add a webhook</string>
+    <string name="webhook_summary_format">%1$s · %2$s</string>
+    <string name="no_webhooks_yet">No webhooks yet. A webhook tells another tool when a conversation, task or memory is new</string>
+    <string name="all_events">All events</string>
+    <string name="webhook_last_delivery_format">last %s</string>
+    <string name="webhook_no_deliveries">no deliveries</string>
+    <string name="send_test">Send test</string>
+    <string name="deliveries">Deliveries</string>
+    <string name="webhook_delivery_format">%1$s · %2$s</string>
+    <string name="no_deliveries_yet">No deliveries yet</string>
+    <string name="delete_webhook_title">Delete this webhook?</string>
+    <string name="webhook_url_label">URL</string>
+    <string name="webhook_description_label">Description (optional)</string>
+    <string name="signing_secret_title">Signing secret</string>
+    <string name="signing_secret_message_format">Copy it now. It is not shown again, and it signs what %s receives</string>
+
+    <!-- Tokens screen -->
+    <string name="revoke_token_title_format">Revoke \"%s\"?</string>
+    <string name="revoke_token_message">Anything that uses this token stops working at once. This cannot be undone</string>
+    <string name="token_scope_format">Scope %s</string>
+    <string name="token_created_format">Created %s</string>
+    <string name="token_last_used_format">Last used %s</string>
+    <string name="token_revoked_format">Revoked %s</string>
+    <string name="token_scope_read">Read: conversations and tasks, and MCP for agents</string>
+    <string name="token_scope_admin">Admin: everything, including this app</string>
+    <string name="token_title_format">Token \"%s\"</string>
+    <string name="token_copy_now_message">Copy it now. The server cannot show it again</string>
+
+    <!-- Developer extras -->
+    <string name="send_diagnostics_to_server">Send diagnostics to my server</string>
+    <string name="turn_off_developer_mode">Turn off developer mode</string>
+    <string name="alert_thresholds">Alert thresholds</string>
+    <string name="pendant_disconnected_minutes">Pendant disconnected, minutes</string>
+    <string name="server_unreachable_minutes">Server unreachable, minutes</string>
+    <string name="battery_percent_label">Battery, percent</string>
+    <string name="save_thresholds">Save thresholds</string>
+
+    <!-- First run extras -->
+    <string name="pairing_step_description">Turn the pendant on, keep it next to the phone, and pick it in the list that opens</string>
+    <string name="set_up_later">Set up later</string>
+
+    <!-- Tasks extras -->
+    <string name="delete_task_title">Delete this task?</string>
+    <string name="edit_task_title">Edit task</string>
+    <string name="task_label">Task</string>
+    <string name="add_task">Add a task</string>
+    <string name="add_task_title">New task</string>
+    <string name="task_due_add">Add due date</string>
+    <string name="task_due_edit">Due date</string>
+    <string name="task_due_clear">No due date</string>
+    <string name="task_due_format">Due %1$s</string>
+
+    <!-- Memories tab -->
+    <string name="no_memories_yet">No memories yet</string>
+    <string name="add_memory">Add a memory</string>
+    <string name="edit_memory_title">Edit memory</string>
+    <string name="memory_label">A fact about you</string>
+
+    <!-- Pendant storage -->
+    <string name="pendant_storage">Pendant storage</string>
+    <string name="sync_now">Sync now</string>
+    <string name="import_or_discard">Import or discard…</string>
+    <string name="discard_audio_title">Discard the stored audio?</string>
+    <string name="discard_audio_message_format">About %s of audio is freed on the pendant without being read. It cannot be recovered</string>
+    <string name="import_audio_title">Import the stored audio?</string>
+    <string name="import_audio_message_format">The pendant holds about %s of audio it recorded while the phone was away. Importing reads it all and uploads it to your server, which takes a while</string>
+
+    <!-- Device extras -->
+    <string name="no_server_set">No server set</string>
+    <string name="api_version_format">API version %d</string>
+    <string name="api_mismatch_format">This server speaks API version %1$d; this app speaks %2$d. Update whichever is older</string>
+    <string name="check_again">Check again</string>
+    <string name="server_url_label">Server URL</string>
+    <string name="token_keep_hint">Token (leave empty to keep)</string>
+    <string name="allow_plain_http_title">Allow plain HTTP?</string>
+    <string name="allow_plain_http_message">Without HTTPS your audio and transcripts cross the network unencrypted. Turn this on only for a server you reach through a VPN or tailnet you trust</string>
+    <string name="app_version_format">Nytka %s</string>
+
+    <!-- Mute schedule -->
+    <string name="mute_schedule">Mute schedule</string>
+    <string name="mute_schedule_description">Nothing is recorded in these windows, as if you had muted. A window can run past midnight</string>
+    <string name="add_window">Add a window</string>
+    <string name="mute_applied_on_server">Also applied on your server</string>
+    <string name="mute_server_failed_format">Server not updated: %s Retried on your next save or app start</string>
+    <string name="time_zone_hint_format">Your server\'s time zone is UTC or not set, but this phone is on %1$s. Set the server to %1$s or the windows will apply at the wrong hours there</string>
+    <string name="set_server_time_zone_format">Set server time zone to %s</string>
+    <string name="window_from_format">From %s</string>
+    <string name="window_to_format">To %s</string>
+    <string name="window_inactive_hint">Pick at least one day and different times</string>
+
+    <!-- Output language -->
+    <string name="output_language_title">Language of summaries</string>
+    <string name="output_language_auto">Follow the conversation</string>
+    <string name="output_language_english">English</string>
+    <string name="output_language_ukrainian">Ukrainian</string>
+
+    <!-- Pendant settings -->
+    <string name="pendant_settings">Pendant settings</string>
+    <string name="led_brightness">LED brightness</string>
+    <string name="microphone_gain">Microphone gain</string>
+    <string name="pendant_settings_note">The pendant keeps these in its own memory; nothing is sent to your server</string>
+
+    <!-- Conversation extras -->
+    <string name="bookmark_content_description">Bookmark</string>
+    <string name="add_a_note">Add a note</string>
+    <string name="bookmark_note_title">Bookmark note</string>
+    <string name="note_label">Note</string>
+    <string name="bookmark_note_hint">Leave it empty to remove the note</string>
+    <string name="who_is_this_title">Who is this?</string>
+    <string name="speaker_name_hint">The same name on another voice joins them into one person</string>
+    <string name="title_label">Title</string>
+    <string name="title_hint">Leave it empty to use the generated title</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+
+    <!-- Ask tab -->
+    <string name="ask_hint">Ask about your conversations</string>
+    <string name="sources">Sources</string>
+    <string name="source_quote">“%1$s”</string>
+
+    <!-- Speech kind: marks -->
+    <string name="speech_chip_media">Media</string>
+    <string name="speech_chip_media_guess">Media?</string>
+    <string name="speech_chip_call">Call</string>
+    <string name="speech_chip_call_guess">Call?</string>
+    <string name="speech_chip_media_probably">Probably media</string>
+    <string name="speech_chip_call_probably">Probably a call</string>
+    <string name="speech_mark_person">Person here</string>
+    <string name="speech_mark_media">Media</string>
+    <string name="speech_mark_call">Call</string>
+    <string name="speech_mark_clear">Clear kind</string>
+    <string name="speech_others_media">Other voices are media</string>
+    <string name="speech_others_people">Other voices are people</string>
+    <string name="speech_mark_failed">The kind could not be saved</string>
+    <!-- Speech kind: phone context -->
+    <string name="phone_mic_channel">Phone microphone</string>
+    <string name="phone_mic_recording">Phone microphone is recording</string>
+    <string name="phone_mic_paused">Phone microphone is paused (muted)</string>
+    <string name="phone_mic_notification_text">Everyone near this phone is recorded. Stop turns it off.</string>
+    <string name="phone_mic_stop">Stop</string>
+    <string name="phone_mic_cannot_start">The phone microphone could not start: the permission is missing or the microphone is in use.</string>
+    <string name="phone_mic_title">Phone microphone</string>
+    <string name="phone_mic_label">Record with this phone\'s microphone</string>
+    <string name="phone_mic_explanation">Records everyone near the phone, for as long as this is on, with an ongoing notification. Off by default; Nytka never turns it on by itself, and it is off again after a restart. Its audio goes to your server apart from the pendant\'s and never joins a pendant conversation. Mute pauses it too.</string>
+    <string name="phone_mic_no_encoder">This phone has no Opus encoder, so it cannot record in the format your server takes.</string>
+    <string name="phone_mic_denied">Nytka needs the microphone and notification permissions for this.</string>
+    <string name="phone_mic_blocked">Android no longer asks for these permissions. Allow the microphone and notifications in the app\'s settings.</string>
+    <string name="phone_mic_failed">Stopped: %1$s</string>
+    <string name="phone_context_title">Phone context</string>
+    <string name="phone_context_label">Tell my server when this phone plays sound</string>
+    <string name="activity_context_label">Also say when I walk, drive or sit still</string>
+    <string name="activity_context_explanation">Android\'s activity recognition marks when walking, running, cycling, being in a vehicle or sitting still begins and ends. Only the activity and its times are sent. Needs the physical activity permission.</string>
+    <string name="activity_context_denied">Nytka needs the physical activity permission for this.</string>
+    <string name="activity_context_blocked">Android no longer asks for the physical activity permission. Allow it in the app\'s settings.</string>
+    <string name="now_playing_context_label">Also say what kind of app plays</string>
+    <string name="now_playing_context_explanation">While an app plays media, tell your server its kind: video, music, podcast, messenger, browser or other. The app\'s name, the title and the artist stay on this phone. Needs notification access; no notification is read.</string>
+    <string name="now_playing_context_access">Notification access is off, so nothing is recorded yet.</string>
+    <string name="now_playing_context_open">Allow notification access</string>
+    <string name="now_playing_listener_label">Nytka: what kind of app plays</string>
+    <string name="phone_context_explanation">Tell your server when this phone plays sound through its speaker, is in a call, has its screen on or plays to headphones. Only times are sent, never what played.</string>
+    <!-- Speech kind: review -->
+    <string name="review_speech_media">Was this a TV or a video?</string>
+    <string name="review_speech_call">Was this a call?</string>
+
+    <!-- Speech kind: list -->
+    <string name="speech_list_hide_media">Hide media</string>
+    <string name="speech_list_media_hidden">Media hidden</string>
+    <string name="speech_list_show_media">Show media again</string>
+    <string name="speech_list_only_media">Nothing here but media</string>
+
+    <!-- First run (SetupStep, PermissionRow, ConsentNote) -->
+    <string-array name="first_run_step_labels">
+        <item>Step one of four</item>
+        <item>Step two of four</item>
+        <item>Step three of four</item>
+        <item>Step four of four</item>
+    </string-array>
+    <string name="setup_server_title">Connect your server</string>
+    <string name="setup_connect">Connect</string>
+    <string name="token_show">Show</string>
+    <string name="token_hide">Hide</string>
+    <string name="setup_permissions_title">Allow what the pendant needs</string>
+    <string name="permission_nearby_name">Nearby devices</string>
+    <string name="permission_nearby_why">Reaches the pendant over Bluetooth.</string>
+    <string name="permission_notifications_name">Notifications</string>
+    <string name="permission_notifications_why">Keeps the capture state in view while Nytka runs.</string>
+    <string name="permission_allowed">Allowed</string>
+    <string name="permission_not_yet">Not allowed yet</string>
+    <string name="setup_consent_title">People near you</string>
+    <string name="setup_consent_body">Read these four points, then tick the box.</string>
+    <string name="consent_point_who">People near you are recorded too. Tell them, and mute the pendant when they ask.</string>
+    <string name="consent_point_stop">Mute the pendant to stop. You can delete any conversation from your server.</string>
+    <string name="consent_point_data">Recordings wait on this phone until they upload to your server, and then live on your server.</string>
+    <string name="setup_pairing_title">Pair your pendant</string>
+    <string name="setup_pair">Pair</string>
+
+    <!-- Your voice: reading -->
+    <string name="voice_listening">Listening through the pendant. The phone\'s microphone is not used.</string>
+    <string name="voice_next_sentence">Next sentence</string>
+    <string name="voice_enough">Enough to send. More is better, up to 2 minutes.</string>
+    <plurals name="voice_need_more">
+        <item quantity="one">Read %d more second to send.</item>
+        <item quantity="other">Read %d more seconds to send.</item>
+    </plurals>
+    <string name="speaker_you">You</string>
+    <string name="speaker_voice_format">Voice %1$d</string>
+    <string name="audio_unreachable">Your server can\'t be reached, so the audio can\'t play.</string>
+    <string name="audio_follow">Follow</string>
+    <string name="audio_back_10">Back 10 seconds</string>
+    <string name="audio_forward_10">Forward 10 seconds</string>
+    <string name="audio_back_10_label">−10</string>
+    <string name="audio_forward_10_label">+10</string>
+    <string name="audio_speed_format">%1$s×</string>
+    <string name="audio_playing_here">Playing here</string>
+    <string name="suggestion_skip">Later</string>
+    <string name="suggestion_skipped">Left for later</string>
+    <string name="action_undo">Undo</string>
+
+    <!-- Settings groups, pendant details, how people nearby know -->
+    <string name="on_this_phone">On this phone</string>
+    <string name="your_server">Your server</string>
+    <string name="developer">Developer</string>
+    <string name="battery">Battery</string>
+    <string name="battery_low_sentence">Under 10%. Charge the pendant soon, or it stops recording.</string>
+    <string name="pendant_details">Pendant details</string>
+    <string name="pendant_address">Address</string>
+    <string name="forget_pendant_title_format">Forget “%s”?</string>
+    <string name="forget_pendant_message_format">%s is removed from Nytka. Capture stops and the pendant has to be paired again. Audio already in the queue still uploads.</string>
+    <string name="token_revoked_short">Revoked</string>
+    <string name="delete_webhook_message_format">%s stops receiving events and its delivery log is removed. This cannot be undone.</string>
+    <string name="about_recording">About recording</string>
+    <string name="signals_title">How people nearby know</string>
+    <string name="signals_device_omi">Omi pendant, firmware 3.0.x</string>
+    <string name="signals_truth">The light never shows that the pendant is recording or muted. While the phone is away it keeps recording to its own memory under a red light, and Nytka drops muted stretches only when it syncs. People nearby know only what you tell them.</string>
+    <string name="signals_light_label">The light</string>
+    <string name="signals_light_blue">Blue, steady</string>
+    <string name="signals_light_blue_means">Connected to the phone</string>
+    <string name="signals_light_red">Red, steady</string>
+    <string name="signals_light_red_means">Not connected to the phone</string>
+    <string name="signals_light_red_blink">Red, blinking</string>
+    <string name="signals_light_red_blink_means">The pendant’s clock is not set</string>
+    <string name="signals_light_charging">Green blinking, alternating with blue or red</string>
+    <string name="signals_light_charging_means">Charging</string>
+    <string name="signals_light_green">Green, steady</string>
+    <string name="signals_light_green_means">Charged</string>
+    <string name="signals_light_off">No light</string>
+    <string name="signals_light_off_means">Powered off</string>
+    <string name="signals_light_boot">One blue pulse, then two green fades</string>
+    <string name="signals_light_boot_means">Starting up</string>
+    <string name="signals_button_label">The button</string>
+    <string name="mute_still_hears">This recorder keeps listening while muted. Nytka throws the audio away on the phone and keeps none of it</string>
+    <string name="signals_button_double">Double-tap</string>
+    <string name="signals_button_double_means">Mutes or unmutes, with one long buzz</string>
+    <string name="signals_button_single">Single tap</string>
+    <string name="signals_button_single_means">Marks the moment, with one short buzz</string>
+    <string name="signals_button_hold">Hold for 3 seconds</string>
+    <string name="signals_button_hold_means">Turns the pendant off</string>
+    <string name="signals_source_omi">From the Omi firmware (BasedHardware/omi, a82aab91e1): set_led_state() in main.c and lib/core/button.c.</string>
+    <string name="search_filter_all">All</string>
+    <string name="search_filter_conversations">Conversations</string>
+    <string name="search_filter_memories">Memories</string>
+    <string name="search_clear">Clear search</string>
+    <string name="search_searching">Searching</string>
+    <string name="search_prompt_title">Search your history</string>
+    <string name="search_prompt_body">Type a word or a name. Results come from your server: conversations, memories and people.</string>
+    <string name="search_nothing_body_format">No conversation, memory or person matches “%1$s”. Try another word.</string>
+    <string name="review_empty_body">Nytka asks here when it is unsure about a name, a voice or a tag.</string>
+    <string name="tag_proposal_reject_label">Not this</string>
+    <string name="cards_heard_in_format">Heard in %1$s</string>
+    <string name="ask_asking">Searching your conversations…</string>
+    <string name="ask_no_answer">Nothing in your conversations answers this.</string>
+    <string name="ask_source_format">Source %1$d</string>
+
+    <!-- Notifications -->
+    <string name="notification_refused_prefix">"Pendant not supported · "</string>
+    <string name="notification_battery_prefix">"%1$d%% · "</string>
+    <plurals name="notification_queued_format">
+        <item quantity="one">%d queued</item>
+        <item quantity="other">%d queued</item>
+    </plurals>
+    <string name="notification_syncing_percent_format">" · syncing %1$d%%"</string>
+    <string name="notification_syncing">" · syncing"</string>
+    <plurals name="alert_pendant_away_format">
+        <item quantity="one">The pendant has been disconnected for %d minute.</item>
+        <item quantity="other">The pendant has been disconnected for %d minutes.</item>
+    </plurals>
+    <plurals name="alert_server_unreachable_format">
+        <item quantity="one">The server has been unreachable for %d minute. Audio waits in the queue.</item>
+        <item quantity="other">The server has been unreachable for %d minutes. Audio waits in the queue.</item>
+    </plurals>
+    <string name="alert_battery_low_format">The pendant battery is at %1$d%%.</string>
+    <string name="alert_queue_filling_format">The upload queue is %1$d%% full; the oldest audio goes first when it fills.</string>
+
+    <!-- Developer: tokens and webhooks -->
+    <string name="no_tokens_yet">No access tokens yet. A token lets another tool read your Nytka server</string>
+    <string name="webhook_http_format">HTTP %1$d</string>
+    <plurals name="webhook_attempts_format">
+        <item quantity="one">%d attempt</item>
+        <item quantity="other">%d attempts</item>
+    </plurals>
+    <string name="no_conversations_body">Speech shows up here a few minutes after it is said.</string>
+    <string name="no_memories_body">Memories are lasting facts about you, such as where you work or what you like. They come from summarized conversations, or you can add one.</string>
+    <string name="tasks_empty_title">No open tasks</string>
+    <string name="tasks_empty_body">Tasks the server finds in your conversations show up here.</string>
+    <plurals name="server_behind_format">
+        <item quantity="one">The server is behind: %1$d chunk has waited since %2$s.</item>
+        <item quantity="other">The server is behind: %1$d chunks have waited since %2$s.</item>
+    </plurals>
+    <string name="server_behind_safe">The audio is stored on your server. Transcripts follow when it catches up.</string>
+    <string name="line_save_memory">Save as a memory</string>
+    <string name="line_memory_title">Save this line as a memory</string>
+    <string name="line_memory_saved">Saved to Memories</string>
+    <string name="ask_idea_last_format">What did %1$s and I talk about last?</string>
+    <string name="ask_idea_promised_format">What did I promise %1$s?</string>
+    <string name="ask_idea_yesterday">What happened yesterday?</string>
+    <string name="ask_idea_open">What is still open on my plate?</string>
+
+    <!-- Transcribe on this phone -->
+    <string name="phone_transcription_title">Transcribe on this phone</string>
+    <string name="phone_transcription_entry_summary">Free draft text, made offline on the phone</string>
+    <string name="phone_transcription_model">Recognition model</string>
+    <string name="phone_transcription_drafts">Drafts</string>
+    <string name="phone_transcription_benchmark">Benchmark</string>
+    <string name="phone_transcription_unavailable">This build has no on-device recogniser. Only the Google Play build has it: its engine is a prebuilt native library, which F-Droid does not accept.</string>
+    <string name="phone_transcription_needs_model">Choose a model below, then switch this on.</string>
+    <string name="phone_transcription_label">Transcribe on this phone</string>
+    <string name="phone_transcription_explanation">Recognise speech on the phone too, free and offline. The text stays on this phone as a draft; your server\'s transcript is still the record.</string>
+    <string name="phone_transcription_on_battery">Also on battery</string>
+    <string name="phone_transcription_charging_only">Runs only while the phone charges.</string>
+    <string name="phone_transcription_battery_format">When the battery is at %1$d%% or more</string>
+    <string name="phone_transcription_waiting_format">About %1$d min of audio waiting</string>
+    <string name="phone_transcription_copying_format">Copied %1$s. Keep this screen open.</string>
+    <string name="phone_transcription_pick">Choose model folder</string>
+    <string name="phone_transcription_delete_model">Delete model</string>
+    <string name="phone_transcription_model_help">The app never downloads a model. On a computer, download a sherpa-onnx model (Parakeet TDT 0.6B v3 int8, about 670 MB, the model your server runs, or a smaller NeMo FastConformer, about 110 MB), unpack it, copy the folder to this phone and choose it here.</string>
+    <string name="phone_transcription_no_drafts">No drafts yet.</string>
+    <string name="phone_transcription_delete_drafts">Delete drafts</string>
+    <string name="phone_transcription_drafts_note">Drafts stay on this phone for 7 days and are never uploaded.</string>
+    <string name="phone_transcription_benchmark_note">Times the model on the fake pendant\'s synthetic recording: speed, memory and battery.</string>
+    <string name="phone_transcription_benchmark_run">Run benchmark</string>
+    <string name="phone_transcription_benchmark_no_battery">Not measured: the phone charges or reports no current</string>
+    <string name="phone_transcription_import_title">Copy this model?</string>
+    <string name="phone_transcription_import_text_format">%1$s, %2$s. Free on this phone: %3$s.</string>
+    <string name="phone_transcription_import_confirm">Copy</string>
+    <string name="phone_transcription_no_room">There is not enough room on this phone for this model.</string>
+    <string name="phone_transcription_no_model_in_folder">This folder holds no model: it needs tokens.txt and the model\'s .onnx files.</string>
+    <string name="phone_transcription_import_failed">The model could not be copied. Try again.</string>
+    <string name="phone_transcription_benchmark_failed">The benchmark could not run this model.</string>
+    <!-- Today, Timeline, Over time (server feature "today") -->
+    <string name="tab_today">Today</string>
+    <string name="tab_timeline">Timeline</string>
+    <string name="tab_over_time">Over time</string>
+    <string name="today_part_morning">Morning</string>
+    <string name="today_part_day">Day</string>
+    <string name="today_part_evening">Evening</string>
+    <string name="today_empty_title">Nothing for today yet</string>
+    <string name="today_empty_body">What matters from today\'s conversations shows here: seven things at most, and nothing private.</string>
+    <string name="today_more">More</string>
+    <string name="item_kind_task">Task</string>
+    <string name="item_kind_memory">Memory</string>
+    <string name="item_kind_note">Note</string>
+    <string name="item_due_format">Due %1$s</string>
+    <string name="item_actions_format">Actions for “%1$s”</string>
+    <string name="item_not_important">Not important</string>
+    <string name="item_where_from">Where this comes from</string>
+    <string name="item_no_lines">Added by hand: no lines to show.</string>
+    <string name="item_open_conversation">Open conversation</string>
+    <string name="evidence_play">Play from here</string>
+    <string name="evidence_you_sure_format">You · %1$d%% sure it is your voice</string>
+    <string name="evidence_someone">Someone</string>
+    <string name="evidence_not_me">Not me</string>
+    <string name="evidence_other_person">Someone else said this</string>
+    <string name="evidence_pick_person">Who said this?</string>
+    <string name="evidence_no_people">No named people yet. Name a voice in a conversation first.</string>
+    <string name="correction_not_important">Marked not important</string>
+    <string name="correction_not_me">Marked as not yours</string>
+    <string name="correction_other_person">Line given to them</string>
+    <string name="correction_undone">Put back</string>
+    <string name="timeline_previous">Previous day</string>
+    <string name="timeline_next">Next day</string>
+    <string name="timeline_back_to_today">Back to today</string>
+    <string name="timeline_empty_title">Nothing heard this day</string>
+    <string name="timeline_empty_body">Scenes show here once the pendant has heard something and the server has read it.</string>
+    <plurals name="timeline_fragments">
+        <item quantity="one">%d short fragment</item>
+        <item quantity="other">%d short fragments</item>
+    </plurals>
+    <string name="timeline_private_format">Private · %1$s. Tap to show.</string>
+    <string name="timeline_all_conversations">All conversations</string>
+    <string name="timeline_vital">Vital</string>
+    <string name="timeline_event_joined_format">%1$s joined</string>
+    <string name="timeline_event_joined_someone">Someone joined</string>
+    <string name="timeline_event_left_format">%1$s left</string>
+    <string name="timeline_event_left_someone">Someone left</string>
+    <string name="timeline_event_media_started">Media started</string>
+    <string name="timeline_event_media_started_format">Media started · %1$s</string>
+    <string name="timeline_event_media_stopped">Media stopped</string>
+    <string name="timeline_event_media_stopped_format">Media stopped · %1$s</string>
+    <string name="timeline_event_call_started">Call started</string>
+    <string name="timeline_event_call_started_format">Call started · %1$s</string>
+    <string name="timeline_event_call_ended">Call ended</string>
+    <string name="timeline_event_call_ended_format">Call ended · %1$s</string>
+    <string name="timeline_event_silence_format">Quiet for %1$d min</string>
+    <string name="timeline_event_silence">Quiet for a while</string>
+    <string name="timeline_event_alone">You were alone</string>
+    <string name="over_time_days_format">%1$d of %2$d days heard</string>
+    <string name="over_time_trusted_format">Patterns are trusted after %1$d days with audio. Nothing here needs you: it fills in as you wear the pendant.</string>
+    <plurals name="over_time_needs_days">
+        <item quantity="one">Needs %d more day</item>
+        <item quantity="other">Needs %d more days</item>
+    </plurals>
+    <string name="over_time_needs_format">Needs %1$d more %2$s</string>
+    <string name="over_time_baseline_format">Usual: %1$s</string>
+    <string name="over_time_empty_title">No patterns yet</string>
+    <string name="over_time_empty_body">Patterns unlock as days with audio add up.</string>
+    <string name="item_kind_marked_format">%1$s · You marked this</string>
+    <string name="item_marked_at_format">You marked this with a tap on the pendant at %1$s.</string>
+    <string name="earlier_title">Earlier</string>
+    <string name="earlier_same_subject">Same subject</string>
+    <string name="topics_title">Topics</string>
+    <string name="topics_filter">Filter by name</string>
+    <string name="topics_kind_tags">Tags</string>
+    <string name="topics_kind_people">People</string>
+    <string name="topics_empty_title">No topics yet</string>
+    <string name="topics_empty_body">A topic appears once the server sees the same tag or person in several conversations.</string>
+    <string name="topic_commitments">Open commitments</string>
+    <string name="topic_moments_title">Moments</string>
+    <plurals name="topic_moments">
+        <item quantity="one">%d moment</item>
+        <item quantity="other">%d moments</item>
+    </plurals>
+    <plurals name="topic_open_commitments">
+        <item quantity="one">%d open commitment</item>
+        <item quantity="other">%d open commitments</item>
+    </plurals>
+    <string name="rollup_week">Week</string>
+    <string name="rollup_month">Month</string>
+    <string name="rollup_year">Year</string>
+    <string name="rollup_all">All time</string>
+    <string name="rollup_changes">What changed</string>
+    <string name="rollup_sources_format">From %1$s and %2$s</string>
+    <plurals name="rollup_conversations">
+        <item quantity="one">%d conversation</item>
+        <item quantity="other">%d conversations</item>
+    </plurals>
+    <plurals name="rollup_digests">
+        <item quantity="one">%d daily digest</item>
+        <item quantity="other">%d daily digests</item>
+    </plurals>
+    <string name="rollup_previous">Earlier summary</string>
+    <string name="rollup_next">Later summary</string>
+    <string name="rollup_empty">No summary for this period yet.</string>
+</resources>

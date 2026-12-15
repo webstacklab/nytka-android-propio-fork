@@ -1,0 +1,69 @@
+name: APK del piloto
+
+on:
+  push:
+    tags: ['piloto-*']
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@b843ebf9b913146b38da2eaa7aeddf76074ae1ad # v6.1.0
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+      - name: Preparar versión y firma
+        env:
+          KEYSTORE: ${{ secrets.NYTKA_PILOT_KEYSTORE }}
+        run: |
+          revision="${GITHUB_REF_NAME#piloto-}"
+          if [[ ! "$revision" =~ ^[1-9][0-9]?$ ]]; then
+            echo "Usa una etiqueta piloto-N, con N de 1 a 99."
+            exit 1
+          fi
+          test -n "$KEYSTORE"
+          umask 077
+          printf '%s' "$KEYSTORE" | base64 --decode > "$RUNNER_TEMP/nytka-piloto.p12"
+          echo "NYTKA_PILOT_REVISION=$revision" >> "$GITHUB_ENV"
+          echo "NYTKA_KEYSTORE_FILE=$RUNNER_TEMP/nytka-piloto.p12" >> "$GITHUB_ENV"
+      - name: Preparar SDK y compilar
+        env:
+          NYTKA_KEYSTORE_PASSWORD: ${{ secrets.NYTKA_PILOT_PASSWORD }}
+          NYTKA_KEY_PASSWORD: ${{ secrets.NYTKA_PILOT_PASSWORD }}
+          NYTKA_KEY_ALIAS: piloto
+        run: |
+          sdkmanager "platforms;android-37"
+          ./gradlew :app:testOssDebugUnitTest --tests '*PhoneMic*' --tests '*DeviceViewModelTest*' :app:assembleOssRelease
+      - name: Verificar firma y permisos
+        run: |
+          apk=app/build/outputs/apk/oss/release/app-oss-release.apk
+          build_tools="$(find "$ANDROID_HOME/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -1)"
+          "$build_tools/apksigner" verify --min-sdk-version 31 "$apk"
+          "$build_tools/aapt2" dump xmltree "$apk" --file AndroidManifest.xml > "$RUNNER_TEMP/manifest.txt"
+          grep -q 'android.permission.RECORD_AUDIO' "$RUNNER_TEMP/manifest.txt"
+          grep -q 'PhoneMicService' "$RUNNER_TEMP/manifest.txt"
+          if grep -Eq 'BIND_NOTIFICATION_LISTENER_SERVICE|BIND_ACCESSIBILITY_SERVICE|READ_SMS|RECEIVE_SMS' "$RUNNER_TEMP/manifest.txt"; then
+            echo "La compilación conserva un permiso fuera del alcance del piloto."
+            exit 1
+          fi
+          cp "$apk" "nytka-0.26.4-$GITHUB_REF_NAME.apk"
+          sha256sum "nytka-0.26.4-$GITHUB_REF_NAME.apk" > SHA256SUMS.txt
+      - name: Publicar en el repositorio privado
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" --verify-tag --prerelease --title "Nytka $GITHUB_REF_NAME" \
+            --notes "APK firmado para el micrófono del teléfono. Usa el servidor Nytka del piloto por Tailscale." \
+            "nytka-0.26.4-$GITHUB_REF_NAME.apk" SHA256SUMS.txt
+      - name: Retirar el archivo temporal de firma
+        if: always()
+        run: rm -f "$RUNNER_TEMP/nytka-piloto.p12"
