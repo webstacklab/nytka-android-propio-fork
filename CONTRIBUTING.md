@@ -31,4 +31,4 @@ developer mode and its fake pendant, which replays `app/src/main/assets/fake_pen
   neither.
 - A Room schema change needs a migration and the exported schema under `core/schemas/`.
 - Never log audio, transcript text or tokens, and never put them in the debug report.
-- Never request `RECORD_AUDIO`.
+- Request `RECORD_AUDIO` only from the Phone microphone switch, never at first run or from the background.

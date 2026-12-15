@@ -118,7 +118,7 @@
     <string name="token_hint">Token</string>
     <string name="private_network_label">Private network (allow plain HTTP)</string>
     <string name="private_network_warning">Plain HTTP sends audio unencrypted. Use it only on a VPN or tailnet you trust</string>
-    <string name="permissions_description">Nytka needs the nearby-devices permission to reach the pendant, and notifications to show that it is recording. It never uses the phone\'s microphone</string>
+    <string name="permissions_description">Nytka needs the nearby-devices permission to reach the pendant, and notifications to show that it is recording. It uses the phone\'s microphone only if you switch on Phone microphone in Device, and asks for that permission then</string>
     <string name="permissions_denied_nearby">Without nearby devices Nytka cannot reach the pendant. Tap Allow to be asked again</string>
     <string name="permissions_blocked_nearby">Without nearby devices Nytka cannot reach the pendant. If Android does not ask again, allow it in the system settings for Nytka, then come back and tap Allow</string>
     <string name="scan_qr_code">Scan QR code</string>

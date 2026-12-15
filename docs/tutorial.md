@@ -50,8 +50,9 @@ Charge the pendant and keep it next to the phone. Open Nytka: the setup has four
 2. **Permissions.** Two rows say what each permission is for and show a check and **Allowed** once it
    is granted. Tap **Allow**. Android shows a prompt for *Nearby devices*, so Nytka can reach
    the pendant, and on Android 13 and later a second one for *Notifications*, for the recording
-   notification and the alerts. There are no others, and Nytka never uses the phone's microphone or
-   location.
+   notification and the alerts. There are no others at this step. Nytka uses the phone's microphone
+   only if you switch on **Phone microphone** on the **Device** screen, and asks for that permission then;
+   location only if you switch on Location tags.
 3. **Consent.** Read the four points: people near you are recorded too, how to stop and delete, that
    recording people without their consent is illegal in some places and you answer for following the
    law (and the pendant also records while the phone is away), and where your recordings live. Tick
