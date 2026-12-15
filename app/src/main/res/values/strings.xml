@@ -491,9 +491,11 @@
     <!-- Status and tabs -->
     <string name="muted">Muted</string>
     <string name="recording">Recording</string>
+    <string name="capture_phone_recording">Recording from phone</string>
     <string name="capture_off">Recording off</string>
     <string name="capture_waiting">Waiting for pendant</string>
     <string name="capture_sentence_recording">Recording from pendant</string>
+    <string name="capture_sentence_phone_recording">Recording from the phone\'s microphone</string>
     <string name="capture_sentence_muted">Muted. Nothing is recorded</string>
     <string name="capture_sentence_waiting">Waiting for pendant. Nothing is recorded</string>
     <string name="capture_sentence_off">Recording off</string>

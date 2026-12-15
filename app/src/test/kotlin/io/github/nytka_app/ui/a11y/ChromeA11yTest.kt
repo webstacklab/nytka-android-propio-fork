@@ -62,6 +62,7 @@ class ChromeA11yTest {
         val sentences =
             listOf(
                 R.string.capture_sentence_recording,
+                R.string.capture_sentence_phone_recording,
                 R.string.capture_sentence_muted,
                 R.string.capture_sentence_waiting,
                 R.string.capture_sentence_off,

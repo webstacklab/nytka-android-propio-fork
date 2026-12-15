@@ -21,7 +21,6 @@ import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import io.github.nytka_app.R
-import io.github.nytka_app.capture.CaptureState
 import io.github.nytka_app.pendant.PendantConnection
 import io.github.nytka_app.ui.conversations.TranscriptionLag
 
@@ -40,7 +39,7 @@ fun StatusCard(
     ) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             CaptureStatusIndicator(
-                CaptureState.of(state.capture, state.muted),
+                state.captureState,
                 style = CaptureStatusStyle.Strip,
             )
             (state.capture.connection as? PendantConnection.Refused)?.let { Problem(it.reason) }

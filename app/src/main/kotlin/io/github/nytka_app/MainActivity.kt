@@ -148,7 +148,7 @@ class MainActivity : ComponentActivity() {
                     true -> {
                         val statusViewModel: StatusViewModel = hiltViewModel()
                         val status by statusViewModel.state.collectAsStateWithLifecycle()
-                        val captureState = CaptureState.of(status.capture, status.muted)
+                        val captureState = status.captureState
                         // Activity-scoped, apart from the People screen's own: it only counts for the tab badge.
                         val review: ReviewViewModel = hiltViewModel()
                         val reviewState by review.state.collectAsStateWithLifecycle()

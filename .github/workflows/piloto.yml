@@ -44,7 +44,13 @@ jobs:
           NYTKA_KEY_PASSWORD: ${{ secrets.NYTKA_PILOT_PASSWORD }}
           NYTKA_KEY_ALIAS: piloto
         run: |
-          ./gradlew :app:testOssDebugUnitTest --tests '*PhoneMic*' --tests '*DeviceViewModelTest*' :app:assembleOssRelease
+          ./gradlew :app:testOssDebugUnitTest --tests '*PhoneMic*' --tests '*DeviceViewModelTest*' \
+            --tests '*CaptureStateTest*' --tests '*StatusUiStateTest*' --tests '*CaptureNotificationTest*' \
+            --tests '*CaptureWidgetTest*' --tests '*ChromeA11yTest*' --tests '*StringsParityTest*' \
+            :app:assembleOssRelease
+      - name: Comprobar estilo (informativo)
+        continue-on-error: true
+        run: ./gradlew :app:ktlintCheck
       - name: Verificar firma y permisos
         run: |
           apk=app/build/outputs/apk/oss/release/app-oss-release.apk

@@ -4,12 +4,15 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import dagger.hilt.android.lifecycle.HiltViewModel
 import io.github.nytka_app.capture.CaptureHub
+import io.github.nytka_app.capture.CaptureState
 import io.github.nytka_app.capture.CaptureStatus
 import io.github.nytka_app.capture.MuteSource
 import io.github.nytka_app.core.queue.FrameQueue
 import io.github.nytka_app.core.settings.SettingsStore
 import io.github.nytka_app.core.upload.UploadState
 import io.github.nytka_app.core.upload.Uploader
+import io.github.nytka_app.phonemic.PhoneMicControls
+import io.github.nytka_app.phonemic.PhoneMicStatus
 import io.github.nytka_app.ui.conversations.Formatting
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -29,7 +32,12 @@ data class StatusUiState(
     val developerMode: Boolean = false,
     /** Uploads fail on the network: on Android 17 that can be the local network permission, so the card offers it. */
     val serverUnreachable: Boolean = false,
-)
+    /** What Phone microphone is doing, so the capture status shows it recording, not only the pendant. */
+    val phoneMic: PhoneMicStatus = PhoneMicStatus.Off,
+) {
+    /** The state the top bar and the status card show. */
+    val captureState: CaptureState get() = CaptureState.of(capture, muted, phoneMic)
+}
 
 /** The one line the status card shows about the server, most useful first. */
 fun serverLine(
@@ -57,9 +65,16 @@ class StatusViewModel
         queue: FrameQueue,
         uploader: Uploader,
         clock: Clock,
+        phoneMic: PhoneMicControls,
     ) : ViewModel() {
         val state: StateFlow<StatusUiState> =
-            combine(hub.status, settings.settings, queue.usage, uploader.state) { capture, current, usage, upload ->
+            combine(
+                hub.status,
+                settings.settings,
+                queue.usage,
+                uploader.state,
+                phoneMic.status,
+            ) { capture, current, usage, upload, mic ->
                 StatusUiState(
                     capture,
                     current.muted,
@@ -67,6 +82,7 @@ class StatusViewModel
                     usage.chunks,
                     current.developerMode,
                     uploadsUnreachable(upload),
+                    mic,
                 )
             }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(STOP_AFTER_MS), StatusUiState())
 

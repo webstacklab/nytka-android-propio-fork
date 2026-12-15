@@ -55,8 +55,9 @@ server; this app is its phone half. [How Nytka compares](docs/explanation/compar
   of app that plays are separate switches, off by default; no app name, title or artist leaves the phone.
   [Phone context](docs/reference/device.md#phone-context).
 - **Can record with the phone's own microphone** (off by default, only while you keep it on): for days without the
-  pendant. An ongoing notification shows while it records, it is off again after a restart, and its audio reaches
-  the server as its own source, never mixed into the pendant's conversations.
+  pendant. An ongoing notification shows while it records, the top bar reads "Recording from phone", it is off
+  again after a restart, and its audio reaches the server as its own source, never mixed into the pendant's
+  conversations.
   [Phone microphone](docs/reference/device.md#phone-microphone).
 - **Shows the server's nudges as notifications** (on by default): a commitment due within a day, the evening recap,
   an unlocked insight, a day unlike your usual. One notification per nudge, and the lock screen shows no text.

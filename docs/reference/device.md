@@ -107,9 +107,9 @@ When the server lists `phone-mic` in `/api/v1/info`, the **Device** screen has a
 default: "Record with this phone's microphone". Turning it on asks Android for the microphone (and, on Android 13 and
 later, notifications) every time it is not yet granted; a refusal keeps it off, a second one offers the settings. It
 then records for as long as the switch stays on, with an ongoing notification ("Phone microphone is recording") and
-its **Stop** action, and Android's green privacy dot. Nytka never turns it on by itself: not at boot, not from the
-companion service or a schedule, and after a restart or when Android stops the app it is off. The pendant's mute
-switch and mute windows pause it too ("paused (muted)").
+its **Stop** action, Android's green privacy dot, and **Recording from phone** in the app's capture status. Nytka
+never turns it on by itself: not at boot, not from the companion service or a schedule, and after a restart or when
+Android stops the app it is off. The pendant's mute switch and mute windows pause it too ("paused (muted)").
 
 It reads 16 kHz mono with Android's `VOICE_RECOGNITION` source (no automatic gain or noise suppression), encodes each
 20 ms with the phone's Opus encoder into the same chunk format as the pendant's, and keeps it in the same queue under

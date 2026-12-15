@@ -494,9 +494,11 @@
     <!-- Status and tabs -->
     <string name="muted">Пауза</string>
     <string name="recording">Записує</string>
+    <string name="capture_phone_recording">Записує з телефона</string>
     <string name="capture_off">Запис вимкнено</string>
     <string name="capture_waiting">Чекає на кулон</string>
     <string name="capture_sentence_recording">Записує з кулона</string>
+    <string name="capture_sentence_phone_recording">Записує мікрофоном телефона</string>
     <string name="capture_sentence_muted">Пауза. Нічого не записується</string>
     <string name="capture_sentence_waiting">Чекає на кулон. Нічого не записується</string>
     <string name="capture_sentence_off">Запис вимкнено</string>

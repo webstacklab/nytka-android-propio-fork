@@ -218,11 +218,14 @@ Memories (Памʼять in Ukrainian). People carries a saffron count of the na
 review items waiting for your answer; the review inbox icon on the People screen uses the same badge.
 
 **Capture status.** Every main screen shows what the pendant's audio is doing at the top, in four states
-that differ in shape and words, not only in colour, so none can be mistaken for another:
+that differ in shape and words, not only in colour, so none can be mistaken for another. While
+[Phone microphone](device.md#phone-microphone) records, it shows a fifth, **Recording from phone**, whatever the
+pendant does; while mute pauses Phone microphone and the pendant is off or waiting, it shows **Muted**:
 
 | State | Glyph | Line under the top bar |
 |---|---|---|
 | **Recording** | Filled green disc | Solid, with a stitch travelling along it |
+| **Recording from phone** | Filled green disc | Solid, with a stitch travelling along it |
 | **Muted** | Two bars | Dashed |
 | **Waiting for pendant** | Broken ring, turning once in 4 s | Dotted |
 | **Recording off** | Ring with a slash | None |

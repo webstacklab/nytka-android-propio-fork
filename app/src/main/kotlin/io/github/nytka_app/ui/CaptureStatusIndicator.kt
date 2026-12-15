@@ -58,9 +58,9 @@ import io.github.nytka_app.ui.theme.NytkaPreviewTheme
 import io.github.nytka_app.ui.theme.NytkaTheme
 
 /**
- * The only recording indicator the phone shows for Nytka (the app never uses the microphone, so Android shows no
- * privacy dot). Each state has its own glyph and words; only Recording is green. TalkBack reads the sentence from a
- * polite live region when the state changes.
+ * Nytka's recording indicator in the app: the pendant's state, or "Recording from phone" while Phone microphone
+ * records (then Android's privacy dot is on too). Each state has its own glyph or words; only the two recording states
+ * are green. TalkBack reads the sentence from a polite live region when the state changes.
  */
 @Composable
 fun CaptureStatusIndicator(
@@ -100,7 +100,7 @@ fun CaptureStatusIndicator(
                 Text(
                     word,
                     style = MaterialTheme.typography.labelLarge,
-                    color = if (state == CaptureState.Recording) color else MaterialTheme.colorScheme.onSurface,
+                    color = if (state.capturing) color else MaterialTheme.colorScheme.onSurface,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
                 )
@@ -140,7 +140,7 @@ fun CaptureThread(
     modifier: Modifier = Modifier,
 ) {
     val color = state.color()
-    val stitch by travellingStitch(running = state == CaptureState.Recording)
+    val stitch by travellingStitch(running = state.capturing)
     Canvas(
         modifier
             .fillMaxWidth()
@@ -149,7 +149,7 @@ fun CaptureThread(
         val y = size.height / 2
         val thin = 2.dp.toPx()
         when (state) {
-            CaptureState.Recording -> {
+            CaptureState.Recording, CaptureState.PhoneRecording -> {
                 drawLine(color, Offset(0f, y), Offset(size.width, y), thin)
                 val period = STITCH_PERIOD.toPx()
                 val length = STITCH_LENGTH.toPx()
@@ -192,7 +192,7 @@ fun CaptureGlyph(
     Canvas(modifier) {
         val unit = size.minDimension / GLYPH_BOX
         when (state) {
-            CaptureState.Recording -> drawCircle(color, radius = 7 * unit)
+            CaptureState.Recording, CaptureState.PhoneRecording -> drawCircle(color, radius = 7 * unit)
             CaptureState.Muted -> bars(color, unit)
             CaptureState.Waiting ->
                 rotate(turn * FULL_TURN) {
@@ -239,7 +239,7 @@ private fun DrawScope.bars(
 @Composable
 private fun CaptureState.color(): Color =
     when (this) {
-        CaptureState.Recording -> NytkaTheme.colors.capture
+        CaptureState.Recording, CaptureState.PhoneRecording -> NytkaTheme.colors.capture
         CaptureState.Muted -> MaterialTheme.colorScheme.onSurface
         CaptureState.Waiting, CaptureState.Off -> MaterialTheme.colorScheme.onSurfaceVariant
     }
@@ -248,6 +248,7 @@ private val CaptureState.sentenceRes: Int
     get() =
         when (this) {
             CaptureState.Recording -> R.string.capture_sentence_recording
+            CaptureState.PhoneRecording -> R.string.capture_sentence_phone_recording
             CaptureState.Muted -> R.string.capture_sentence_muted
             CaptureState.Waiting -> R.string.capture_sentence_waiting
             CaptureState.Off -> R.string.capture_sentence_off

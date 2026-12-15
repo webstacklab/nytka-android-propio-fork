@@ -84,7 +84,7 @@ fun CaptureWidgetContent(
 ) {
     val context = LocalContext.current
     val state = CaptureState.of(status)
-    val glyph = if (state == CaptureState.Recording) CaptureGreen else GlanceTheme.colors.onSurfaceVariant
+    val glyph = if (state.capturing) CaptureGreen else GlanceTheme.colors.onSurfaceVariant
     val toggle =
         actionStartService(
             Intent(context, CaptureService::class.java)
