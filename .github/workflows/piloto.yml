@@ -21,6 +21,9 @@ jobs:
           distribution: temurin
           java-version: 21
       - uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+      - uses: android-actions/setup-android@be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd # v4.0.4
+        with:
+          packages: "platforms;android-37 build-tools;36.0.0"
       - name: Preparar versión y firma
         env:
           KEYSTORE: ${{ secrets.NYTKA_PILOT_KEYSTORE }}
@@ -41,7 +44,6 @@ jobs:
           NYTKA_KEY_PASSWORD: ${{ secrets.NYTKA_PILOT_PASSWORD }}
           NYTKA_KEY_ALIAS: piloto
         run: |
-          sdkmanager "platforms;android-37"
           ./gradlew :app:testOssDebugUnitTest --tests '*PhoneMic*' --tests '*DeviceViewModelTest*' :app:assembleOssRelease
       - name: Verificar firma y permisos
         run: |
