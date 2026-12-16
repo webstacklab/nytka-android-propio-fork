@@ -1,4 +1,4 @@
-## [⬇️ Descargar APK (build 5)](https://github.com/webstacklab/nytka-android-propio-fork/releases/download/piloto-5/nytka-android-propio-fork-0.26.4-5.apk)
+## [⬇️ Descargar APK (build 6)](https://github.com/webstacklab/nytka-android-propio-fork/releases/download/piloto-6/nytka-android-propio-fork-0.26.4-6.apk)
 
 <!-- readme:header:start -->
 <p>
@@ -59,7 +59,8 @@ server; this app is its phone half. [How Nytka compares](docs/explanation/compar
 - **Can record with the phone's own microphone** (off by default, only while you keep it on): for days without the
   pendant. An ongoing notification shows while it records, the top bar reads "Recording from phone", it is off
   again after a restart, and its audio reaches the server as its own source, never mixed into the pendant's
-  conversations.
+  conversations. A small home-screen widget (Record/Stop) and a "Nytka" quick settings tile start and stop it
+  without opening the app; when a permission or the server's support is missing they open Device instead.
   [Phone microphone](docs/reference/device.md#phone-microphone).
 - **Shows the server's nudges as notifications** (on by default): a commitment due within a day, the evening recap,
   an unlocked insight, a day unlike your usual. One notification per nudge, and the lock screen shows no text.

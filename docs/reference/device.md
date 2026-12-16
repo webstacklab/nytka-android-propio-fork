@@ -117,6 +117,20 @@ its own capture session. Each chunk goes to the server with `X-Nytka-Source: pho
 it never joins a pendant conversation. A phone without an Opus encoder cannot use it, and the switch says so. Battery
 use is not measured yet; expect it to cost more than the pendant's Bluetooth capture.
 
+Two shortcuts start and stop it without opening the app, and only on your tap:
+
+- The **Phone microphone widget** (3×1, apart from the pendant widget) shows **Recording from phone**, **Phone mic
+  paused** or **Phone mic off**, with a **Record** or **Stop** button. Tapping elsewhere opens Device.
+- The **Nytka** quick settings tile is active (highlighted) while Phone microphone records or is paused, inactive
+  otherwise; its subtitle says the same where the launcher shows one. A tap toggles it.
+
+Android 14 and later start a microphone service only while the app is in the foreground, so **Record** and the tile
+open a transparent step, `PhoneMicShortcutActivity`, that starts it and closes at once. Before starting it checks what
+the switch would: the Opus encoder, the microphone and notification permissions, and that the server lists
+`phone-mic` (it asks `/api/v1/info`, waiting at most 5 s). If anything is missing it opens the **Device** screen with
+a short notice instead, so you switch it on there once and Android asks for the permissions. **Stop** and the tile
+stop it at once. The widget and the tile follow the service, also when you stop it from the notification or the app.
+
 ## Phone context
 
 When the server lists `context-ranges` in `/api/v1/info`, the **Device** screen has a **Phone context** switch,

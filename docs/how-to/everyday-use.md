@@ -12,6 +12,9 @@ Muting, bookmarks, the widget, alerts and the other things you do day to day. Ba
   pendant or Recording off; only Recording is green), pendant battery and the upload queue length. It
   follows your launcher's light or dark theme and your wallpaper's colours, and keeps the recording green;
   tap it to open the app, or tap **Mute**/**Unmute** to toggle recording without opening it.
+- A second, smaller widget and the **Nytka** quick settings tile start and stop
+  [Phone microphone](../reference/device.md#phone-microphone) with one tap: **Record**/**Stop** on the widget,
+  the tile highlighted while it records.
 - **Bookmark** with a single tap on the pendant: one short buzz after about a second means it is kept.
   A double tap (or two quick single taps) mutes instead and keeps no bookmark. **Bookmark** in the
   notification does the same from the phone. Bookmarks upload like audio, also while muted. A
