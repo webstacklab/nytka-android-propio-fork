@@ -1,3 +1,5 @@
+## [⬇️ Descargar APK (build 5)](https://github.com/webstacklab/nytka-android-propio-fork/releases/download/piloto-5/nytka-android-propio-fork-0.26.4-5.apk)
+
 <!-- readme:header:start -->
 <p>
   <img alt="status: Active" src="https://img.shields.io/badge/status-Active-2ea44f">
