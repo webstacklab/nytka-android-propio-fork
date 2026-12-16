@@ -38,8 +38,9 @@ import javax.inject.Inject
 /**
  * Records the phone's microphone while the user keeps "Phone microphone" on: a foreground service of type
  * `microphone` with an ongoing notification and its Stop action. One run is one capture session of source
- * `phone-mic`, sequence numbers from 0 without holes, never mixed with the pendant's. It is started only from the
- * Device screen, never by boot, the companion service or a schedule, and is not restarted after Android stops it.
+ * `phone-mic`, sequence numbers from 0 without holes, never mixed with the pendant's. It is started only by a tap: the
+ * Device switch, or the widget and tile through [PhoneMicShortcutActivity]; never by boot, the companion service or a
+ * schedule, and it is not restarted after Android stops it.
  * The mute switch and the mute windows pause it. Frames go into the same Room queue as the pendant's, are sealed
  * every 30 s and uploaded by the shared [Uploader].
  */

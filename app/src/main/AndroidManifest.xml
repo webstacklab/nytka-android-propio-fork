@@ -83,6 +83,30 @@
             android:exported="false"
             android:foregroundServiceType="microphone" />
 
+        <!-- The widget's and the tile's step into the foreground: Android starts a microphone service only from there. -->
+        <activity
+            android:name=".phonemic.PhoneMicShortcutActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <!-- Quick settings tile "Nytka": switches Phone microphone on a tap, never by itself (CLAUDE.md, invariant 7). -->
+        <service
+            android:name=".phonemic.PhoneMicTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_phone_mic"
+            android:label="@string/phone_mic_tile_label"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.quicksettings.TOGGLEABLE_TILE"
+                android:value="true" />
+        </service>
+
         <service
             android:name=".capture.NytkaCompanionService"
             android:exported="true"
@@ -110,6 +134,18 @@
             <meta-data
                 android:name="android.appwidget.provider"
                 android:resource="@xml/capture_widget_info" />
+        </receiver>
+
+        <receiver
+            android:name=".phonemic.PhoneMicWidgetProvider"
+            android:exported="false"
+            android:label="@string/phone_mic_title">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/phone_mic_widget_info" />
         </receiver>
 
         <!-- Shares the diagnostics CSV: read-only, for one file in the cache's diagnostics folder. -->

@@ -99,6 +99,8 @@ fun LifeNavHost(
     onRouteShown: (String?) -> Unit = {},
     /** Moments that links from outside the app ask for; each opens over the current tab. */
     moments: Flow<Moment> = emptyFlow(),
+    /** Requests from outside the app (the Phone microphone widget and tile) to show the Device screen. */
+    deviceRequests: Flow<Unit> = emptyFlow(),
 ) {
     val navController = rememberNavController()
     val navigation = Navigation(navController)
@@ -107,6 +109,9 @@ fun LifeNavHost(
     LaunchedEffect(current) { onRouteShown(current) }
     // Waits for the graph: a link that started the app arrives before the first composition sets it.
     LaunchedEffect(navController, moments) { moments.collect { moment -> navigation.open(moment) } }
+    LaunchedEffect(navController, deviceRequests) {
+        deviceRequests.collect { navController.navigate(DEVICE_ROUTE) { launchSingleTop = true } }
+    }
     val tabs = AppTab.bar(threeTabs = true)
     val onTab = tabs.any { it.route == current }
 

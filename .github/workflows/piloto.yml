@@ -46,7 +46,7 @@ jobs:
         run: |
           ./gradlew :app:testOssDebugUnitTest --tests '*PhoneMic*' --tests '*DeviceViewModelTest*' \
             --tests '*CaptureStateTest*' --tests '*StatusUiStateTest*' --tests '*CaptureNotificationTest*' \
-            --tests '*CaptureWidgetTest*' --tests '*ChromeA11yTest*' --tests '*StringsParityTest*' \
+            --tests '*CaptureWidgetTest*' --tests '*PhoneMicShortcutTest*' --tests '*PhoneMicWidgetTest*' --tests '*ChromeA11yTest*' --tests '*StringsParityTest*' \
             :app:assembleOssRelease
       - name: Comprobar estilo (informativo)
         continue-on-error: true

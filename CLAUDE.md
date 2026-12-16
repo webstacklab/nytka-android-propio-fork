@@ -17,7 +17,7 @@ Robolectric, MockWebServer, Turbine · ktlint, detekt.
 |---|---|
 | `:pendant` | One driver per `RecorderModel` behind `Pendant` (Omi: `OmiPendant`, `OmiDriver`; Limitless: `LimitlessPendant`, `LimitlessDriver`, `LimitlessProtocol`, `LimitlessStorage`, `LimitlessSettings`, `OpusFrames`, from `BasedHardware/omi` at `afad3b7`, **untested on real hardware**, tested against `FakeLimitless`, so no doc says it works). `Pendant` has `model` and `Capabilities` (storage, buttons, haptic, audio switch, settings, firmware stream, codec; the app reads haptic, audio switch, firmware stream and codec so far, the rest are declared but not wired yet), `RecorderModel` (id, service UUID, source, capabilities; `of(null)` is Omi), `FrameAssembler`, `OmiPendant` (Bluetooth) and `OmiDriver` (Omi's capabilities, button codes, haptic codes), `RecorderStorage` (stored audio read and freed by position; `StoredRange`, `StoredBlock`), the storage service behind it for Omi (`OmiStorage`, `RingProtocol`, `RingRecords`), the settings service (`OmiSettings`: LED brightness, mic gain), `FirmwareVersion`, `FirmwareStream`, `FakePendant` with `FakeRing`; no UI |
 | `:core` | chunk format, `FrameQueue` (Room), capture times and the mute filter (`ring/`), settings, `NytkaApi` and its clients, `Uploader`, `diagnostics/` (event log, samples, upload), `location/` (saved places, location tags), `context/` (context ranges), `transcribe/` (on-device draft text: the `OnDeviceTranscriber` seam, `DraftAudioTap`, `SpeechSegments`, `DraftTranscription`); tested on the JVM |
-| `:app` | Hilt wiring, `CaptureController`, `StorageSyncController`, `PendantSettingsController`, `firmware/` (release check) and the services; `capture/` also holds the home-screen widget, the companion-device service, the phone-context recorder, `MuteLogRecorder` and `DiagnosticsRecorder`; `briefs/` (morning brief notifications), `phonemic/` (Phone microphone: `PhoneMicService`, `PhoneMicRecorder`, `OpusEncoder`), `quiet/` (quiet-day notice), `transcribe/` (model import, Opus decoder, worker, benchmark), alerts, Compose screens; `src/play` holds the sherpa-onnx engine, `src/oss` a stand-in without it |
+| `:app` | Hilt wiring, `CaptureController`, `StorageSyncController`, `PendantSettingsController`, `firmware/` (release check) and the services; `capture/` also holds the home-screen widget, the companion-device service, the phone-context recorder, `MuteLogRecorder` and `DiagnosticsRecorder`; `briefs/` (morning brief notifications), `phonemic/` (Phone microphone: `PhoneMicService`, `PhoneMicRecorder`, `OpusEncoder`, its widget, tile and `PhoneMicShortcut`), `quiet/` (quiet-day notice), `transcribe/` (model import, Opus decoder, worker, benchmark), alerts, Compose screens; `src/play` holds the sherpa-onnx engine, `src/oss` a stand-in without it |
 
 ## Commands
 
@@ -62,7 +62,10 @@ Robolectric, MockWebServer, Turbine · ktlint, detekt.
    message, never the server's response text, except the field messages of a `400`.
 7. **The phone's microphone records only while you switched Phone microphone on.** Off by default; the app never
    turns it on by itself, never at boot, never from a schedule or the companion service, and it is off after a
-   restart (`START_NOT_STICKY`, no stored setting). While it records, `PhoneMicService`, a foreground service of type
+   restart (`START_NOT_STICKY`, no stored setting). Only a tap starts it: the Device switch, or the Phone microphone
+   widget and the "Nytka" quick settings tile, which go through `PhoneMicShortcutActivity` (a transparent activity,
+   since Android starts a `microphone` service only from the foreground) and open Device instead when a permission,
+   the encoder or the server's `phone-mic` is missing (`PhoneMicShortcut`). While it records, `PhoneMicService`, a foreground service of type
    `microphone`, shows an ongoing notification with Stop, and Android's privacy dot is on. Its audio is its own
    capture source (`CaptureSource.PHONE_MIC`): it never enters a pendant session, and it goes to the server with
    `X-Nytka-Source: phone-mic`, only to a server that lists `phone-mic`. Both builds work without the permission.

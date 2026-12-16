@@ -39,7 +39,10 @@ interface PhoneMicControls {
     /** Whether this phone has the Opus encoder the chunk format needs. */
     fun available(): Boolean
 
-    /** Only from a visible screen, after the permission: Android refuses a microphone service from the background. */
+    /**
+     * Only from a visible screen, after the permission: Android refuses a microphone service from the background. The
+     * Device screen, or [PhoneMicShortcutActivity] for the widget and the tile.
+     */
     fun start()
 
     fun stop()

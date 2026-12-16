@@ -1,5 +1,6 @@
 package io.github.nytka_app
 
+import android.content.Context
 import android.content.Intent
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -126,17 +127,35 @@ class MainActivity : ComponentActivity() {
     /** Moments that `nytka://conversation/…` links ask for ([MomentUri]); the layout opens each once. */
     private val moments = Channel<Moment>(Channel.CONFLATED)
 
+    /** Requests to show the Device screen: the Phone microphone widget and tile, when something is missing. */
+    private val deviceRequests = Channel<Unit>(Channel.CONFLATED)
+
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         MomentUri.parse(intent.dataString)?.let(moments::trySend)
+        if (intent.getBooleanExtra(EXTRA_OPEN_DEVICE, false)) deviceRequests.trySend(Unit)
+    }
+
+    companion object {
+        private const val EXTRA_OPEN_DEVICE = "io.github.nytka_app.extra.OPEN_DEVICE"
+
+        /** Opens the app on the Device screen, where Phone microphone's switch asks for what it needs. */
+        fun openDevice(context: Context): Intent =
+            Intent(context, MainActivity::class.java)
+                .putExtra(EXTRA_OPEN_DEVICE, true)
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_SINGLE_TOP)
     }
 
     @OptIn(ExperimentalMaterial3Api::class)
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
-        if (savedInstanceState == null) MomentUri.parse(intent?.dataString)?.let(moments::trySend)
+        if (savedInstanceState == null) {
+            MomentUri.parse(intent?.dataString)?.let(moments::trySend)
+            if (intent?.getBooleanExtra(EXTRA_OPEN_DEVICE, false) == true) deviceRequests.trySend(Unit)
+        }
         val momentFlow = moments.receiveAsFlow()
+        val deviceFlow = deviceRequests.receiveAsFlow()
         setContent {
             val app: AppViewModel = hiltViewModel()
             val wallpaperColors by app.wallpaperColors.collectAsStateWithLifecycle()
@@ -163,6 +182,7 @@ class MainActivity : ComponentActivity() {
                                     screens = lifeScreens(status, statusViewModel::setMuted, peopleBadge, features),
                                     onRouteShown = { review.refresh() },
                                     moments = momentFlow,
+                                    deviceRequests = deviceFlow,
                                     topBar = { onOpenDevice, onSearch, onBack ->
                                         AppBar(captureState, onOpenDevice, onSearch, onBack)
                                     },
@@ -175,6 +195,7 @@ class MainActivity : ComponentActivity() {
                                     captureState,
                                     peopleBadge,
                                     momentFlow,
+                                    deviceFlow,
                                 ) { review.refresh() }
                         }
                     }
@@ -230,11 +251,13 @@ private fun FiveTabs(
     captureState: CaptureState,
     peopleBadge: Int,
     moments: Flow<Moment>,
+    deviceRequests: Flow<Unit>,
     onRouteShown: () -> Unit,
 ) {
     NytkaNavHost(
         peopleBadge = peopleBadge,
         conversationRequests = remember(moments) { moments.map { it.conversationId } },
+        deviceRequests = deviceRequests,
         onRouteShown = { onRouteShown() },
         topBar = { onOpenDevice -> AppBar(captureState, onOpenDevice) },
         conversations = { openRequests, onOpenPerson -> ConversationsTab(status, onMute, openRequests, onOpenPerson) },

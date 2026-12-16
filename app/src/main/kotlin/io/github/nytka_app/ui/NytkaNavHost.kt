@@ -62,6 +62,8 @@ fun NytkaNavHost(
     onRouteShown: (String?) -> Unit = {},
     /** Conversations that links from outside the app ask for; each opens in the Conversations tab. */
     conversationRequests: Flow<String> = emptyFlow(),
+    /** Requests from outside the app (the Phone microphone widget and tile) to show the Device screen. */
+    deviceRequests: Flow<Unit> = emptyFlow(),
 ) {
     val navController = rememberNavController()
     val backStack by navController.currentBackStackEntryAsState()
@@ -85,6 +87,7 @@ fun NytkaNavHost(
         select(AppTab.Conversations.route)
     }
     LaunchedEffect(conversationRequests) { conversationRequests.collect { onOpenConversation(it) } }
+    LaunchedEffect(deviceRequests) { deviceRequests.collect { select(DEVICE_ROUTE) } }
     val onOpenPerson = { id: String ->
         personRequests.trySend(id)
         select(AppTab.People.route)
